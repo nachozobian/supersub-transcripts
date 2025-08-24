@@ -1,0 +1,3252 @@
+# Transcripción con Timestamps
+
+## Segmento 1 [00:03 - 00:06]
+[Music]
+
+<!-- JSON: {"start": 3.22, "end": 6.720000000000001, "text": "[Music]"} -->
+
+## Segmento 2 [00:04 - 00:07]
+in order to decide who does what on a
+
+<!-- JSON: {"start": 4.56, "end": 7.7589999999999995, "text": "in order to decide who does what on a"} -->
+
+## Segmento 3 [00:06 - 00:09]
+project
+
+<!-- JSON: {"start": 6.72, "end": 9.84, "text": "project"} -->
+
+## Segmento 4 [00:07 - 00:11]
+we have to consider and outline our
+
+<!-- JSON: {"start": 7.759, "end": 11.120000000000001, "text": "we have to consider and outline our"} -->
+
+## Segmento 5 [00:09 - 00:13]
+needs
+
+<!-- JSON: {"start": 9.84, "end": 13.2, "text": "needs"} -->
+
+## Segmento 6 [00:11 - 00:16]
+choosing the right people for a team is
+
+<!-- JSON: {"start": 11.12, "end": 16.08, "text": "choosing the right people for a team is"} -->
+
+## Segmento 7 [00:13 - 00:17]
+a big task and one every project manager
+
+<!-- JSON: {"start": 13.2, "end": 17.919999999999998, "text": "a big task and one every project manager"} -->
+
+## Segmento 8 [00:16 - 00:20]
+should take seriously
+
+<!-- JSON: {"start": 16.08, "end": 20.24, "text": "should take seriously"} -->
+
+## Segmento 9 [00:17 - 00:22]
+after all these are the people who do
+
+<!-- JSON: {"start": 17.92, "end": 22.400000000000002, "text": "after all these are the people who do"} -->
+
+## Segmento 10 [00:20 - 00:24]
+the work on the project so we want to
+
+<!-- JSON: {"start": 20.24, "end": 24.56, "text": "the work on the project so we want to"} -->
+
+## Segmento 11 [00:22 - 00:25]
+make sure we have the right people lined
+
+<!-- JSON: {"start": 22.4, "end": 25.68, "text": "make sure we have the right people lined"} -->
+
+## Segmento 12 [00:24 - 00:28]
+up
+
+<!-- JSON: {"start": 24.56, "end": 28.32, "text": "up"} -->
+
+## Segmento 13 [00:25 - 00:30]
+when identifying people resources we
+
+<!-- JSON: {"start": 25.68, "end": 30.24, "text": "when identifying people resources we"} -->
+
+## Segmento 14 [00:28 - 00:32]
+need to carefully consider the project
+
+<!-- JSON: {"start": 28.32, "end": 32.8, "text": "need to carefully consider the project"} -->
+
+## Segmento 15 [00:30 - 00:34]
+needs and use that info to guide our
+
+<!-- JSON: {"start": 30.24, "end": 34.879999999999995, "text": "needs and use that info to guide our"} -->
+
+## Segmento 16 [00:32 - 00:37]
+decision making
+
+<!-- JSON: {"start": 32.8, "end": 37.44, "text": "decision making"} -->
+
+## Segmento 17 [00:34 - 00:39]
+first a project manager will make a list
+
+<!-- JSON: {"start": 34.88, "end": 39.68, "text": "first a project manager will make a list"} -->
+
+## Segmento 18 [00:37 - 00:41]
+of roles that they'll need on their team
+
+<!-- JSON: {"start": 37.44, "end": 41.839999999999996, "text": "of roles that they'll need on their team"} -->
+
+## Segmento 19 [00:39 - 00:43]
+to complete each task
+
+<!-- JSON: {"start": 39.68, "end": 43.76, "text": "to complete each task"} -->
+
+## Segmento 20 [00:41 - 00:45]
+in the same way that a project manager
+
+<!-- JSON: {"start": 41.84, "end": 45.52, "text": "in the same way that a project manager"} -->
+
+## Segmento 21 [00:43 - 00:48]
+is accountable for the overall
+
+<!-- JSON: {"start": 43.76, "end": 48.718999999999994, "text": "is accountable for the overall"} -->
+
+## Segmento 22 [00:45 - 00:50]
+initiation planning execution and
+
+<!-- JSON: {"start": 45.52, "end": 50.559000000000005, "text": "initiation planning execution and"} -->
+
+## Segmento 23 [00:48 - 00:53]
+completion of a project
+
+<!-- JSON: {"start": 48.719, "end": 53.120000000000005, "text": "completion of a project"} -->
+
+## Segmento 24 [00:50 - 00:55]
+the person in each role is accountable
+
+<!-- JSON: {"start": 50.559, "end": 55.599999999999994, "text": "the person in each role is accountable"} -->
+
+## Segmento 25 [00:53 - 00:57]
+for specific tasks within the project
+
+<!-- JSON: {"start": 53.12, "end": 57.199, "text": "for specific tasks within the project"} -->
+
+## Segmento 26 [00:55 - 00:58]
+life cycle
+
+<!-- JSON: {"start": 55.6, "end": 58.399, "text": "life cycle"} -->
+
+## Segmento 27 [00:57 - 01:00]
+for example
+
+<!-- JSON: {"start": 57.199, "end": 60.879, "text": "for example"} -->
+
+## Segmento 28 [00:58 - 01:03]
+a home construction project team might
+
+<!-- JSON: {"start": 58.399, "end": 63.039, "text": "a home construction project team might"} -->
+
+## Segmento 29 [01:00 - 01:06]
+include roles on their list like an
+
+<!-- JSON: {"start": 60.879, "end": 66.15899999999999, "text": "include roles on their list like an"} -->
+
+## Segmento 30 [01:03 - 01:08]
+architect a site manager and multiple
+
+<!-- JSON: {"start": 63.039, "end": 68.799, "text": "architect a site manager and multiple"} -->
+
+## Segmento 31 [01:06 - 01:11]
+construction workers
+
+<!-- JSON: {"start": 66.159, "end": 71.52000000000001, "text": "construction workers"} -->
+
+## Segmento 32 [01:08 - 01:13]
+once the tasks are clearly laid out the
+
+<!-- JSON: {"start": 68.799, "end": 73.84, "text": "once the tasks are clearly laid out the"} -->
+
+## Segmento 33 [01:11 - 01:16]
+project manager decides how many people
+
+<!-- JSON: {"start": 71.52, "end": 76.32, "text": "project manager decides how many people"} -->
+
+## Segmento 34 [01:13 - 01:18]
+they'll need on their team
+
+<!-- JSON: {"start": 73.84, "end": 78.24000000000001, "text": "they'll need on their team"} -->
+
+## Segmento 35 [01:16 - 01:19]
+this can vary greatly depending on the
+
+<!-- JSON: {"start": 76.32, "end": 79.67999999999999, "text": "this can vary greatly depending on the"} -->
+
+## Segmento 36 [01:18 - 01:22]
+project's size
+
+<!-- JSON: {"start": 78.24, "end": 82.32, "text": "project's size"} -->
+
+## Segmento 37 [01:19 - 01:24]
+for small projects a team may only need
+
+<!-- JSON: {"start": 79.68, "end": 84.24000000000001, "text": "for small projects a team may only need"} -->
+
+## Segmento 38 [01:22 - 01:26]
+three or four people to complete the
+
+<!-- JSON: {"start": 82.32, "end": 86.39999999999999, "text": "three or four people to complete the"} -->
+
+## Segmento 39 [01:24 - 01:28]
+deliverables on time
+
+<!-- JSON: {"start": 84.24, "end": 88.72, "text": "deliverables on time"} -->
+
+## Segmento 40 [01:26 - 01:30]
+and for larger projects a team might
+
+<!-- JSON: {"start": 86.4, "end": 90.479, "text": "and for larger projects a team might"} -->
+
+## Segmento 41 [01:28 - 01:32]
+include dozens
+
+<!-- JSON: {"start": 88.72, "end": 92.88, "text": "include dozens"} -->
+
+## Segmento 42 [01:30 - 01:35]
+at google we sometimes have hundreds of
+
+<!-- JSON: {"start": 90.479, "end": 95.67999999999999, "text": "at google we sometimes have hundreds of"} -->
+
+## Segmento 43 [01:32 - 01:38]
+googlers working on the same project
+
+<!-- JSON: {"start": 92.88, "end": 98.0, "text": "googlers working on the same project"} -->
+
+## Segmento 44 [01:35 - 01:41]
+getting the team size right is important
+
+<!-- JSON: {"start": 95.68, "end": 101.28, "text": "getting the team size right is important"} -->
+
+## Segmento 45 [01:38 - 01:43]
+for a bunch of reasons for example when
+
+<!-- JSON: {"start": 98.0, "end": 103.28, "text": "for a bunch of reasons for example when"} -->
+
+## Segmento 46 [01:41 - 01:45]
+there's a lot of people on a project
+
+<!-- JSON: {"start": 101.28, "end": 105.119, "text": "there's a lot of people on a project"} -->
+
+## Segmento 47 [01:43 - 01:46]
+communication sometimes becomes
+
+<!-- JSON: {"start": 103.28, "end": 106.399, "text": "communication sometimes becomes"} -->
+
+## Segmento 48 [01:45 - 01:48]
+difficult
+
+<!-- JSON: {"start": 105.119, "end": 108.479, "text": "difficult"} -->
+
+## Segmento 49 [01:46 - 01:50]
+that makes it more likely for someone to
+
+<!-- JSON: {"start": 106.399, "end": 110.64, "text": "that makes it more likely for someone to"} -->
+
+## Segmento 50 [01:48 - 01:52]
+miss important details
+
+<!-- JSON: {"start": 108.479, "end": 112.88, "text": "miss important details"} -->
+
+## Segmento 51 [01:50 - 01:55]
+but if your team is too small there
+
+<!-- JSON: {"start": 110.64, "end": 115.04, "text": "but if your team is too small there"} -->
+
+## Segmento 52 [01:52 - 01:57]
+might not be enough people to finish all
+
+<!-- JSON: {"start": 112.88, "end": 117.52, "text": "might not be enough people to finish all"} -->
+
+## Segmento 53 [01:55 - 01:59]
+the tasks
+
+<!-- JSON: {"start": 115.04, "end": 119.52000000000001, "text": "the tasks"} -->
+
+## Segmento 54 [01:57 - 02:02]
+once you know how many people you need
+
+<!-- JSON: {"start": 117.52, "end": 122.15899999999999, "text": "once you know how many people you need"} -->
+
+## Segmento 55 [01:59 - 02:04]
+on your team you have to think about who
+
+<!-- JSON: {"start": 119.52, "end": 124.24, "text": "on your team you have to think about who"} -->
+
+## Segmento 56 [02:02 - 02:06]
+does what
+
+<!-- JSON: {"start": 122.159, "end": 126.159, "text": "does what"} -->
+
+## Segmento 57 [02:04 - 02:08]
+to decide on the right person for each
+
+<!-- JSON: {"start": 124.24, "end": 128.399, "text": "to decide on the right person for each"} -->
+
+## Segmento 58 [02:06 - 02:10]
+role a project manager needs to think
+
+<!-- JSON: {"start": 126.159, "end": 130.31900000000002, "text": "role a project manager needs to think"} -->
+
+## Segmento 59 [02:08 - 02:11]
+carefully about skills
+
+<!-- JSON: {"start": 128.399, "end": 131.68, "text": "carefully about skills"} -->
+
+## Segmento 60 [02:10 - 02:13]
+makes sense right
+
+<!-- JSON: {"start": 130.319, "end": 133.44, "text": "makes sense right"} -->
+
+## Segmento 61 [02:11 - 02:14]
+if you're managing the construction of a
+
+<!-- JSON: {"start": 131.68, "end": 134.4, "text": "if you're managing the construction of a"} -->
+
+## Segmento 62 [02:13 - 02:16]
+house
+
+<!-- JSON: {"start": 133.44, "end": 136.0, "text": "house"} -->
+
+## Segmento 63 [02:14 - 02:18]
+you want to know that the construction
+
+<!-- JSON: {"start": 134.4, "end": 138.08, "text": "you want to know that the construction"} -->
+
+## Segmento 64 [02:16 - 02:20]
+workers who are building the frame or
+
+<!-- JSON: {"start": 136.0, "end": 140.56, "text": "workers who are building the frame or"} -->
+
+## Segmento 65 [02:18 - 02:22]
+installing the drywall have the skills
+
+<!-- JSON: {"start": 138.08, "end": 142.72, "text": "installing the drywall have the skills"} -->
+
+## Segmento 66 [02:20 - 02:24]
+needed to do it properly
+
+<!-- JSON: {"start": 140.56, "end": 144.64000000000001, "text": "needed to do it properly"} -->
+
+## Segmento 67 [02:22 - 02:26]
+it's on the project manager to ensure
+
+<!-- JSON: {"start": 142.72, "end": 146.56, "text": "it's on the project manager to ensure"} -->
+
+## Segmento 68 [02:24 - 02:29]
+that everyone on the team has the right
+
+<!-- JSON: {"start": 144.64, "end": 149.44, "text": "that everyone on the team has the right"} -->
+
+## Segmento 69 [02:26 - 02:31]
+skills to do the job
+
+<!-- JSON: {"start": 146.56, "end": 151.28, "text": "skills to do the job"} -->
+
+## Segmento 70 [02:29 - 02:33]
+but it's also important to remember that
+
+<!-- JSON: {"start": 149.44, "end": 153.28, "text": "but it's also important to remember that"} -->
+
+## Segmento 71 [02:31 - 02:35]
+skills can be taught
+
+<!-- JSON: {"start": 151.28, "end": 155.44, "text": "skills can be taught"} -->
+
+## Segmento 72 [02:33 - 02:37]
+if someone doesn't have a certain skill
+
+<!-- JSON: {"start": 153.28, "end": 157.92, "text": "if someone doesn't have a certain skill"} -->
+
+## Segmento 73 [02:35 - 02:39]
+initially they might still be a great
+
+<!-- JSON: {"start": 155.44, "end": 159.84, "text": "initially they might still be a great"} -->
+
+## Segmento 74 [02:37 - 02:41]
+fit for the team
+
+<!-- JSON: {"start": 157.92, "end": 161.92, "text": "fit for the team"} -->
+
+## Segmento 75 [02:39 - 02:44]
+maybe this person brings a positive
+
+<!-- JSON: {"start": 159.84, "end": 164.56, "text": "maybe this person brings a positive"} -->
+
+## Segmento 76 [02:41 - 02:46]
+attitude and attention to detail
+
+<!-- JSON: {"start": 161.92, "end": 166.319, "text": "attitude and attention to detail"} -->
+
+## Segmento 77 [02:44 - 02:48]
+perfectly good reasons to have them on
+
+<!-- JSON: {"start": 164.56, "end": 168.08, "text": "perfectly good reasons to have them on"} -->
+
+## Segmento 78 [02:46 - 02:49]
+your team
+
+<!-- JSON: {"start": 166.319, "end": 169.92, "text": "your team"} -->
+
+## Segmento 79 [02:48 - 02:52]
+just keep in mind that if a teammate
+
+<!-- JSON: {"start": 168.08, "end": 172.4, "text": "just keep in mind that if a teammate"} -->
+
+## Segmento 80 [02:49 - 02:54]
+doesn't have the necessary skills
+
+<!-- JSON: {"start": 169.92, "end": 174.319, "text": "doesn't have the necessary skills"} -->
+
+## Segmento 81 [02:52 - 02:58]
+it's important that they are trained in
+
+<!-- JSON: {"start": 172.4, "end": 178.239, "text": "it's important that they are trained in"} -->
+
+## Segmento 82 [02:54 - 03:00]
+time so not to cause project delays
+
+<!-- JSON: {"start": 174.319, "end": 180.39999999999998, "text": "time so not to cause project delays"} -->
+
+## Segmento 83 [02:58 - 03:02]
+when choosing teammates a project
+
+<!-- JSON: {"start": 178.239, "end": 182.48000000000002, "text": "when choosing teammates a project"} -->
+
+## Segmento 84 [03:00 - 03:04]
+manager also has to factor in each
+
+<!-- JSON: {"start": 180.4, "end": 184.72, "text": "manager also has to factor in each"} -->
+
+## Segmento 85 [03:02 - 03:06]
+person's availability and whether
+
+<!-- JSON: {"start": 182.48, "end": 186.72, "text": "person's availability and whether"} -->
+
+## Segmento 86 [03:04 - 03:08]
+they'll feel motivated to complete their
+
+<!-- JSON: {"start": 184.72, "end": 188.959, "text": "they'll feel motivated to complete their"} -->
+
+## Segmento 87 [03:06 - 03:10]
+assigned tasks
+
+<!-- JSON: {"start": 186.72, "end": 190.239, "text": "assigned tasks"} -->
+
+## Segmento 88 [03:08 - 03:12]
+for example
+
+<!-- JSON: {"start": 188.959, "end": 192.56, "text": "for example"} -->
+
+## Segmento 89 [03:10 - 03:14]
+you might know a fantastic site manager
+
+<!-- JSON: {"start": 190.239, "end": 194.959, "text": "you might know a fantastic site manager"} -->
+
+## Segmento 90 [03:12 - 03:16]
+who'd make a great asset to the team
+
+<!-- JSON: {"start": 192.56, "end": 196.4, "text": "who'd make a great asset to the team"} -->
+
+## Segmento 91 [03:14 - 03:18]
+but if they're already staffed on
+
+<!-- JSON: {"start": 194.959, "end": 198.8, "text": "but if they're already staffed on"} -->
+
+## Segmento 92 [03:16 - 03:21]
+another big project they might not have
+
+<!-- JSON: {"start": 196.4, "end": 201.04, "text": "another big project they might not have"} -->
+
+## Segmento 93 [03:18 - 03:23]
+the time to commit to yours
+
+<!-- JSON: {"start": 198.8, "end": 203.519, "text": "the time to commit to yours"} -->
+
+## Segmento 94 [03:21 - 03:26]
+or even if they do have the time they
+
+<!-- JSON: {"start": 201.04, "end": 206.0, "text": "or even if they do have the time they"} -->
+
+## Segmento 95 [03:23 - 03:27]
+may not feel like this project will give
+
+<!-- JSON: {"start": 203.519, "end": 207.76, "text": "may not feel like this project will give"} -->
+
+## Segmento 96 [03:26 - 03:29]
+them the visibility they need for a
+
+<!-- JSON: {"start": 206.0, "end": 209.36, "text": "them the visibility they need for a"} -->
+
+## Segmento 97 [03:27 - 03:32]
+promotion
+
+<!-- JSON: {"start": 207.76, "end": 212.0, "text": "promotion"} -->
+
+## Segmento 98 [03:29 - 03:32]
+motivation is a key ingredient to great
+
+<!-- JSON: {"start": 209.36, "end": 212.87900000000002, "text": "motivation is a key ingredient to great"} -->
+
+## Segmento 99 [03:32 - 03:34]
+work
+
+<!-- JSON: {"start": 212.0, "end": 214.799, "text": "work"} -->
+
+## Segmento 100 [03:32 - 03:37]
+so it's a good idea to pick people who
+
+<!-- JSON: {"start": 212.879, "end": 217.44, "text": "so it's a good idea to pick people who"} -->
+
+## Segmento 101 [03:34 - 03:38]
+are excited to get involved
+
+<!-- JSON: {"start": 214.799, "end": 218.64000000000001, "text": "are excited to get involved"} -->
+
+## Segmento 102 [03:37 - 03:40]
+but of course
+
+<!-- JSON: {"start": 217.44, "end": 220.159, "text": "but of course"} -->
+
+## Segmento 103 [03:38 - 03:41]
+we don't always get to choose our
+
+<!-- JSON: {"start": 218.64, "end": 221.67999999999998, "text": "we don't always get to choose our"} -->
+
+## Segmento 104 [03:40 - 03:44]
+resources
+
+<!-- JSON: {"start": 220.159, "end": 224.56, "text": "resources"} -->
+
+## Segmento 105 [03:41 - 03:47]
+sometimes another manager or team lead
+
+<!-- JSON: {"start": 221.68, "end": 227.519, "text": "sometimes another manager or team lead"} -->
+
+## Segmento 106 [03:44 - 03:49]
+might just assign people to roles
+
+<!-- JSON: {"start": 224.56, "end": 229.68, "text": "might just assign people to roles"} -->
+
+## Segmento 107 [03:47 - 03:52]
+when this happens it's the project
+
+<!-- JSON: {"start": 227.519, "end": 232.159, "text": "when this happens it's the project"} -->
+
+## Segmento 108 [03:49 - 03:54]
+manager's challenge to deliver the best
+
+<!-- JSON: {"start": 229.68, "end": 234.31900000000002, "text": "manager's challenge to deliver the best"} -->
+
+## Segmento 109 [03:52 - 03:56]
+work with what we're given
+
+<!-- JSON: {"start": 232.159, "end": 236.239, "text": "work with what we're given"} -->
+
+## Segmento 110 [03:54 - 03:58]
+let's check in on our project at office
+
+<!-- JSON: {"start": 234.319, "end": 238.48, "text": "let's check in on our project at office"} -->
+
+## Segmento 111 [03:56 - 03:59]
+screen where we're rolling out a new
+
+<!-- JSON: {"start": 236.239, "end": 239.76, "text": "screen where we're rolling out a new"} -->
+
+## Segmento 112 [03:58 - 04:02]
+service
+
+<!-- JSON: {"start": 238.48, "end": 242.319, "text": "service"} -->
+
+## Segmento 113 [03:59 - 04:05]
+as a project manager it's up to you to
+
+<!-- JSON: {"start": 239.76, "end": 245.84, "text": "as a project manager it's up to you to"} -->
+
+## Segmento 114 [04:02 - 04:07]
+decide who you need on your team
+
+<!-- JSON: {"start": 242.319, "end": 247.67999999999998, "text": "decide who you need on your team"} -->
+
+## Segmento 115 [04:05 - 04:10]
+you have to ask yourself questions on
+
+<!-- JSON: {"start": 245.84, "end": 250.0, "text": "you have to ask yourself questions on"} -->
+
+## Segmento 116 [04:07 - 04:11]
+things like staff experience
+
+<!-- JSON: {"start": 247.68, "end": 251.59900000000002, "text": "things like staff experience"} -->
+
+## Segmento 117 [04:10 - 04:13]
+availability
+
+<!-- JSON: {"start": 250.0, "end": 253.439, "text": "availability"} -->
+
+## Segmento 118 [04:11 - 04:15]
+the workspace
+
+<!-- JSON: {"start": 251.599, "end": 255.599, "text": "the workspace"} -->
+
+## Segmento 119 [04:13 - 04:17]
+team member workload on other projects
+
+<!-- JSON: {"start": 253.439, "end": 257.519, "text": "team member workload on other projects"} -->
+
+## Segmento 120 [04:15 - 04:20]
+and more
+
+<!-- JSON: {"start": 255.599, "end": 260.32, "text": "and more"} -->
+
+## Segmento 121 [04:17 - 04:22]
+for example who on the team has office
+
+<!-- JSON: {"start": 257.519, "end": 262.4, "text": "for example who on the team has office"} -->
+
+## Segmento 122 [04:20 - 04:24]
+landscaping experience
+
+<!-- JSON: {"start": 260.32, "end": 264.24, "text": "landscaping experience"} -->
+
+## Segmento 123 [04:22 - 04:25]
+who's local to the city where the launch
+
+<!-- JSON: {"start": 262.4, "end": 265.52, "text": "who's local to the city where the launch"} -->
+
+## Segmento 124 [04:24 - 04:27]
+will happen
+
+<!-- JSON: {"start": 264.24, "end": 267.52, "text": "will happen"} -->
+
+## Segmento 125 [04:25 - 04:30]
+who can be fully dedicated to this
+
+<!-- JSON: {"start": 265.52, "end": 270.639, "text": "who can be fully dedicated to this"} -->
+
+## Segmento 126 [04:27 - 04:32]
+project for the next eight weeks
+
+<!-- JSON: {"start": 267.52, "end": 272.88, "text": "project for the next eight weeks"} -->
+
+## Segmento 127 [04:30 - 04:34]
+there's no exact formula for putting
+
+<!-- JSON: {"start": 270.639, "end": 274.639, "text": "there's no exact formula for putting"} -->
+
+## Segmento 128 [04:32 - 04:37]
+together the right team
+
+<!-- JSON: {"start": 272.88, "end": 277.12, "text": "together the right team"} -->
+
+## Segmento 129 [04:34 - 04:39]
+which makes it a little tricky
+
+<!-- JSON: {"start": 274.639, "end": 279.199, "text": "which makes it a little tricky"} -->
+
+## Segmento 130 [04:37 - 04:41]
+every situation is different and calls
+
+<!-- JSON: {"start": 277.12, "end": 281.759, "text": "every situation is different and calls"} -->
+
+## Segmento 131 [04:39 - 04:44]
+for a different set of skills experience
+
+<!-- JSON: {"start": 279.199, "end": 284.0, "text": "for a different set of skills experience"} -->
+
+## Segmento 132 [04:41 - 04:46]
+and perspectives
+
+<!-- JSON: {"start": 281.759, "end": 286.24, "text": "and perspectives"} -->
+
+## Segmento 133 [04:44 - 04:48]
+it can be helpful to look deeper into
+
+<!-- JSON: {"start": 284.0, "end": 288.96, "text": "it can be helpful to look deeper into"} -->
+
+## Segmento 134 [04:46 - 04:52]
+each task on the project
+
+<!-- JSON: {"start": 286.24, "end": 292.72, "text": "each task on the project"} -->
+
+## Segmento 135 [04:48 - 04:55]
+always ask yourself these key questions
+
+<!-- JSON: {"start": 288.96, "end": 295.19899999999996, "text": "always ask yourself these key questions"} -->
+
+## Segmento 136 [04:52 - 04:57]
+how many people do i need on my team
+
+<!-- JSON: {"start": 292.72, "end": 297.44000000000005, "text": "how many people do i need on my team"} -->
+
+## Segmento 137 [04:55 - 05:00]
+each step of the way
+
+<!-- JSON: {"start": 295.199, "end": 300.639, "text": "each step of the way"} -->
+
+## Segmento 138 [04:57 - 05:03]
+which team members do i need and when
+
+<!-- JSON: {"start": 297.44, "end": 303.12, "text": "which team members do i need and when"} -->
+
+## Segmento 139 [05:00 - 05:04]
+are those experts already busy on other
+
+<!-- JSON: {"start": 300.639, "end": 304.72, "text": "are those experts already busy on other"} -->
+
+## Segmento 140 [05:03 - 05:07]
+projects
+
+<!-- JSON: {"start": 303.12, "end": 307.039, "text": "projects"} -->
+
+## Segmento 141 [05:04 - 05:10]
+who makes the final decisions on project
+
+<!-- JSON: {"start": 304.72, "end": 310.03900000000004, "text": "who makes the final decisions on project"} -->
+
+## Segmento 142 [05:07 - 05:10]
+resources
+
+<!-- JSON: {"start": 307.039, "end": 310.039, "text": "resources"} -->
+
+## Segmento 143 [05:12 - 05:16]
+to feel confident in your team
+
+<!-- JSON: {"start": 312.56, "end": 316.8, "text": "to feel confident in your team"} -->
+
+## Segmento 144 [05:14 - 05:18]
+you need to know each person's role from
+
+<!-- JSON: {"start": 314.72, "end": 318.40000000000003, "text": "you need to know each person's role from"} -->
+
+## Segmento 145 [05:16 - 05:20]
+the start
+
+<!-- JSON: {"start": 316.8, "end": 320.639, "text": "the start"} -->
+
+## Segmento 146 [05:18 - 05:23]
+clearly laying out the responsibilities
+
+<!-- JSON: {"start": 318.4, "end": 323.44, "text": "clearly laying out the responsibilities"} -->
+
+## Segmento 147 [05:20 - 05:26]
+for each role helps everyone know what
+
+<!-- JSON: {"start": 320.639, "end": 326.72, "text": "for each role helps everyone know what"} -->
+
+## Segmento 148 [05:23 - 05:29]
+project tasks they're accountable for
+
+<!-- JSON: {"start": 323.44, "end": 329.44, "text": "project tasks they're accountable for"} -->
+
+## Segmento 149 [05:26 - 05:31]
+odds are you can't complete this project
+
+<!-- JSON: {"start": 326.72, "end": 331.68, "text": "odds are you can't complete this project"} -->
+
+## Segmento 150 [05:29 - 05:34]
+on your own even if you're the best
+
+<!-- JSON: {"start": 329.44, "end": 334.479, "text": "on your own even if you're the best"} -->
+
+## Segmento 151 [05:31 - 05:36]
+project manager of all time which we
+
+<!-- JSON: {"start": 331.68, "end": 336.639, "text": "project manager of all time which we"} -->
+
+## Segmento 152 [05:34 - 05:38]
+know you will be
+
+<!-- JSON: {"start": 334.479, "end": 338.71999999999997, "text": "know you will be"} -->
+
+## Segmento 153 [05:36 - 05:39]
+before we jump into the specific rules
+
+<!-- JSON: {"start": 336.639, "end": 339.919, "text": "before we jump into the specific rules"} -->
+
+## Segmento 154 [05:38 - 05:41]
+on a project
+
+<!-- JSON: {"start": 338.72, "end": 341.91900000000004, "text": "on a project"} -->
+
+## Segmento 155 [05:39 - 05:43]
+we want to call out that some roles
+
+<!-- JSON: {"start": 339.919, "end": 343.44, "text": "we want to call out that some roles"} -->
+
+## Segmento 156 [05:41 - 05:46]
+aren't fixed
+
+<!-- JSON: {"start": 341.919, "end": 346.15999999999997, "text": "aren't fixed"} -->
+
+## Segmento 157 [05:43 - 05:49]
+sometimes team members need to adapt and
+
+<!-- JSON: {"start": 343.44, "end": 349.36, "text": "sometimes team members need to adapt and"} -->
+
+## Segmento 158 [05:46 - 05:51]
+take on more than one role at a time
+
+<!-- JSON: {"start": 346.16, "end": 351.199, "text": "take on more than one role at a time"} -->
+
+## Segmento 159 [05:49 - 05:53]
+this usually happens if the company is
+
+<!-- JSON: {"start": 349.36, "end": 353.759, "text": "this usually happens if the company is"} -->
+
+## Segmento 160 [05:51 - 05:56]
+small or resources are limited
+
+<!-- JSON: {"start": 351.199, "end": 356.56, "text": "small or resources are limited"} -->
+
+## Segmento 161 [05:53 - 05:59]
+for example at a small firm you might be
+
+<!-- JSON: {"start": 353.759, "end": 359.039, "text": "for example at a small firm you might be"} -->
+
+## Segmento 162 [05:56 - 06:00]
+the project manager designer and
+
+<!-- JSON: {"start": 356.56, "end": 360.32, "text": "the project manager designer and"} -->
+
+## Segmento 163 [05:59 - 06:02]
+marketer
+
+<!-- JSON: {"start": 359.039, "end": 362.88, "text": "marketer"} -->
+
+## Segmento 164 [06:00 - 06:04]
+whether they're fixed or not we always
+
+<!-- JSON: {"start": 360.32, "end": 364.96, "text": "whether they're fixed or not we always"} -->
+
+## Segmento 165 [06:02 - 06:06]
+have these project roles
+
+<!-- JSON: {"start": 362.88, "end": 366.96, "text": "have these project roles"} -->
+
+## Segmento 166 [06:04 - 06:08]
+project sponsors
+
+<!-- JSON: {"start": 364.96, "end": 368.96, "text": "project sponsors"} -->
+
+## Segmento 167 [06:06 - 06:11]
+team members
+
+<!-- JSON: {"start": 366.96, "end": 371.28, "text": "team members"} -->
+
+## Segmento 168 [06:08 - 06:12]
+customers or users
+
+<!-- JSON: {"start": 368.96, "end": 372.79999999999995, "text": "customers or users"} -->
+
+## Segmento 169 [06:11 - 06:15]
+stakeholders
+
+<!-- JSON: {"start": 371.28, "end": 375.44, "text": "stakeholders"} -->
+
+## Segmento 170 [06:12 - 06:17]
+and of course the project manager
+
+<!-- JSON: {"start": 372.8, "end": 377.84000000000003, "text": "and of course the project manager"} -->
+
+## Segmento 171 [06:15 - 06:19]
+let's learn more about each of them
+
+<!-- JSON: {"start": 375.44, "end": 379.919, "text": "let's learn more about each of them"} -->
+
+## Segmento 172 [06:17 - 06:21]
+a project sponsor is the person who's
+
+<!-- JSON: {"start": 377.84, "end": 381.84, "text": "a project sponsor is the person who's"} -->
+
+## Segmento 173 [06:19 - 06:24]
+accountable for the project and who
+
+<!-- JSON: {"start": 379.919, "end": 384.0, "text": "accountable for the project and who"} -->
+
+## Segmento 174 [06:21 - 06:26]
+ensures the project delivers the agreed
+
+<!-- JSON: {"start": 381.84, "end": 386.23999999999995, "text": "ensures the project delivers the agreed"} -->
+
+## Segmento 175 [06:24 - 06:28]
+upon value to the business they play a
+
+<!-- JSON: {"start": 384.0, "end": 388.08, "text": "upon value to the business they play a"} -->
+
+## Segmento 176 [06:26 - 06:29]
+vital leadership role throughout the
+
+<!-- JSON: {"start": 386.24, "end": 389.44, "text": "vital leadership role throughout the"} -->
+
+## Segmento 177 [06:28 - 06:32]
+process
+
+<!-- JSON: {"start": 388.08, "end": 392.56, "text": "process"} -->
+
+## Segmento 178 [06:29 - 06:34]
+sometimes they fund the project
+
+<!-- JSON: {"start": 389.44, "end": 394.639, "text": "sometimes they fund the project"} -->
+
+## Segmento 179 [06:32 - 06:36]
+the sponsor will probably communicate
+
+<!-- JSON: {"start": 392.56, "end": 396.72, "text": "the sponsor will probably communicate"} -->
+
+## Segmento 180 [06:34 - 06:38]
+directly with managers and key
+
+<!-- JSON: {"start": 394.639, "end": 398.16, "text": "directly with managers and key"} -->
+
+## Segmento 181 [06:36 - 06:39]
+stakeholders
+
+<!-- JSON: {"start": 396.72, "end": 399.91900000000004, "text": "stakeholders"} -->
+
+## Segmento 182 [06:38 - 06:42]
+team members are the heart of the
+
+<!-- JSON: {"start": 398.16, "end": 402.319, "text": "team members are the heart of the"} -->
+
+## Segmento 183 [06:39 - 06:44]
+operation they're the people doing the
+
+<!-- JSON: {"start": 399.919, "end": 404.79999999999995, "text": "operation they're the people doing the"} -->
+
+## Segmento 184 [06:42 - 06:45]
+day-to-day work and making the project
+
+<!-- JSON: {"start": 402.319, "end": 405.68, "text": "day-to-day work and making the project"} -->
+
+## Segmento 185 [06:44 - 06:47]
+happen
+
+<!-- JSON: {"start": 404.8, "end": 407.44, "text": "happen"} -->
+
+## Segmento 186 [06:45 - 06:49]
+the customers are the people who will
+
+<!-- JSON: {"start": 405.68, "end": 409.039, "text": "the customers are the people who will"} -->
+
+## Segmento 187 [06:47 - 06:51]
+get some sort of value from a
+
+<!-- JSON: {"start": 407.44, "end": 411.44, "text": "get some sort of value from a"} -->
+
+## Segmento 188 [06:49 - 06:53]
+successfully landed project since the
+
+<!-- JSON: {"start": 409.039, "end": 413.59999999999997, "text": "successfully landed project since the"} -->
+
+## Segmento 189 [06:51 - 06:55]
+project aims to deliver something useful
+
+<!-- JSON: {"start": 411.44, "end": 415.039, "text": "project aims to deliver something useful"} -->
+
+## Segmento 190 [06:53 - 06:57]
+to the customers
+
+<!-- JSON: {"start": 413.6, "end": 417.36, "text": "to the customers"} -->
+
+## Segmento 191 [06:55 - 06:59]
+the customers needs usually define the
+
+<!-- JSON: {"start": 415.039, "end": 419.36, "text": "the customers needs usually define the"} -->
+
+## Segmento 192 [06:57 - 07:01]
+project's requirements
+
+<!-- JSON: {"start": 417.36, "end": 421.68, "text": "project's requirements"} -->
+
+## Segmento 193 [06:59 - 07:03]
+you can think of them as the buyers of
+
+<!-- JSON: {"start": 419.36, "end": 423.599, "text": "you can think of them as the buyers of"} -->
+
+## Segmento 194 [07:01 - 07:05]
+the project
+
+<!-- JSON: {"start": 421.68, "end": 425.28000000000003, "text": "the project"} -->
+
+## Segmento 195 [07:03 - 07:07]
+in some situations
+
+<!-- JSON: {"start": 423.599, "end": 427.919, "text": "in some situations"} -->
+
+## Segmento 196 [07:05 - 07:10]
+we have both customers and users for a
+
+<!-- JSON: {"start": 425.28, "end": 430.08, "text": "we have both customers and users for a"} -->
+
+## Segmento 197 [07:07 - 07:11]
+project and we need to differentiate
+
+<!-- JSON: {"start": 427.919, "end": 431.919, "text": "project and we need to differentiate"} -->
+
+## Segmento 198 [07:10 - 07:13]
+between the two
+
+<!-- JSON: {"start": 430.08, "end": 433.039, "text": "between the two"} -->
+
+## Segmento 199 [07:11 - 07:15]
+simply put
+
+<!-- JSON: {"start": 431.919, "end": 435.28, "text": "simply put"} -->
+
+## Segmento 200 [07:13 - 07:17]
+users are the people that ultimately use
+
+<!-- JSON: {"start": 433.039, "end": 437.12, "text": "users are the people that ultimately use"} -->
+
+## Segmento 201 [07:15 - 07:18]
+the product that your project will
+
+<!-- JSON: {"start": 435.28, "end": 438.55999999999995, "text": "the product that your project will"} -->
+
+## Segmento 202 [07:17 - 07:20]
+produce
+
+<!-- JSON: {"start": 437.12, "end": 440.479, "text": "produce"} -->
+
+## Segmento 203 [07:18 - 07:22]
+to make the distinction nice and clear
+
+<!-- JSON: {"start": 438.56, "end": 442.88, "text": "to make the distinction nice and clear"} -->
+
+## Segmento 204 [07:20 - 07:25]
+for you think of it this way
+
+<!-- JSON: {"start": 440.479, "end": 445.12, "text": "for you think of it this way"} -->
+
+## Segmento 205 [07:22 - 07:27]
+a software company has created a type of
+
+<!-- JSON: {"start": 442.88, "end": 447.44, "text": "a software company has created a type of"} -->
+
+## Segmento 206 [07:25 - 07:29]
+software that allows teams to
+
+<!-- JSON: {"start": 445.12, "end": 449.36, "text": "software that allows teams to"} -->
+
+## Segmento 207 [07:27 - 07:31]
+communicate with each other in an
+
+<!-- JSON: {"start": 447.44, "end": 451.759, "text": "communicate with each other in an"} -->
+
+## Segmento 208 [07:29 - 07:34]
+instant message application
+
+<!-- JSON: {"start": 449.36, "end": 454.319, "text": "instant message application"} -->
+
+## Segmento 209 [07:31 - 07:35]
+the software is purchased by corporation
+
+<!-- JSON: {"start": 451.759, "end": 455.84000000000003, "text": "the software is purchased by corporation"} -->
+
+## Segmento 210 [07:34 - 07:37]
+abc
+
+<!-- JSON: {"start": 454.319, "end": 457.68, "text": "abc"} -->
+
+## Segmento 211 [07:35 - 07:39]
+they are the customer
+
+<!-- JSON: {"start": 455.84, "end": 459.919, "text": "they are the customer"} -->
+
+## Segmento 212 [07:37 - 07:42]
+but the users are everyone within
+
+<!-- JSON: {"start": 457.68, "end": 462.88, "text": "but the users are everyone within"} -->
+
+## Segmento 213 [07:39 - 07:46]
+corporation abc that will be using the
+
+<!-- JSON: {"start": 459.919, "end": 466.15999999999997, "text": "corporation abc that will be using the"} -->
+
+## Segmento 214 [07:42 - 07:48]
+instant message application every day
+
+<!-- JSON: {"start": 462.88, "end": 468.96, "text": "instant message application every day"} -->
+
+## Segmento 215 [07:46 - 07:50]
+stakeholders are anyone involved in the
+
+<!-- JSON: {"start": 466.16, "end": 470.56, "text": "stakeholders are anyone involved in the"} -->
+
+## Segmento 216 [07:48 - 07:52]
+project
+
+<!-- JSON: {"start": 468.96, "end": 472.479, "text": "project"} -->
+
+## Segmento 217 [07:50 - 07:53]
+those who have a vested interest in the
+
+<!-- JSON: {"start": 470.56, "end": 473.919, "text": "those who have a vested interest in the"} -->
+
+## Segmento 218 [07:52 - 07:55]
+project success
+
+<!-- JSON: {"start": 472.479, "end": 475.84, "text": "project success"} -->
+
+## Segmento 219 [07:53 - 07:57]
+primary stakeholders are people who
+
+<!-- JSON: {"start": 473.919, "end": 477.68, "text": "primary stakeholders are people who"} -->
+
+## Segmento 220 [07:55 - 07:59]
+expect to benefit directly from the
+
+<!-- JSON: {"start": 475.84, "end": 479.52, "text": "expect to benefit directly from the"} -->
+
+## Segmento 221 [07:57 - 08:01]
+project's completion
+
+<!-- JSON: {"start": 477.68, "end": 481.599, "text": "project's completion"} -->
+
+## Segmento 222 [07:59 - 08:04]
+while secondary stakeholders play an
+
+<!-- JSON: {"start": 479.52, "end": 484.479, "text": "while secondary stakeholders play an"} -->
+
+## Segmento 223 [08:01 - 08:06]
+intermediary role and are indirectly
+
+<!-- JSON: {"start": 481.599, "end": 486.8, "text": "intermediary role and are indirectly"} -->
+
+## Segmento 224 [08:04 - 08:08]
+impacted by the project
+
+<!-- JSON: {"start": 484.479, "end": 488.56, "text": "impacted by the project"} -->
+
+## Segmento 225 [08:06 - 08:10]
+secondary stakeholders may be
+
+<!-- JSON: {"start": 486.8, "end": 490.96000000000004, "text": "secondary stakeholders may be"} -->
+
+## Segmento 226 [08:08 - 08:12]
+contractors or members of a partner
+
+<!-- JSON: {"start": 488.56, "end": 492.8, "text": "contractors or members of a partner"} -->
+
+## Segmento 227 [08:10 - 08:14]
+organization
+
+<!-- JSON: {"start": 490.96, "end": 494.96, "text": "organization"} -->
+
+## Segmento 228 [08:12 - 08:17]
+the both primary and secondary
+
+<!-- JSON: {"start": 492.8, "end": 497.199, "text": "the both primary and secondary"} -->
+
+## Segmento 229 [08:14 - 08:19]
+stakeholders help project managers
+
+<!-- JSON: {"start": 494.96, "end": 499.919, "text": "stakeholders help project managers"} -->
+
+## Segmento 230 [08:17 - 08:22]
+define project goals and outcomes
+
+<!-- JSON: {"start": 497.199, "end": 502.24, "text": "define project goals and outcomes"} -->
+
+## Segmento 231 [08:19 - 08:25]
+and finally we can't forget the project
+
+<!-- JSON: {"start": 499.919, "end": 505.599, "text": "and finally we can't forget the project"} -->
+
+## Segmento 232 [08:22 - 08:27]
+manager the person who plans organizes
+
+<!-- JSON: {"start": 502.24, "end": 507.919, "text": "manager the person who plans organizes"} -->
+
+## Segmento 233 [08:25 - 08:30]
+and oversees the whole project
+
+<!-- JSON: {"start": 505.599, "end": 510.08, "text": "and oversees the whole project"} -->
+
+## Segmento 234 [08:27 - 08:32]
+that's you
+
+<!-- JSON: {"start": 507.919, "end": 512.0799999999999, "text": "that's you"} -->
+
+## Segmento 235 [08:30 - 08:34]
+let's now plug these roles into our
+
+<!-- JSON: {"start": 510.08, "end": 514.24, "text": "let's now plug these roles into our"} -->
+
+## Segmento 236 [08:32 - 08:36]
+office screen project
+
+<!-- JSON: {"start": 512.08, "end": 516.5600000000001, "text": "office screen project"} -->
+
+## Segmento 237 [08:34 - 08:38]
+recall that officegreen is a commercial
+
+<!-- JSON: {"start": 514.24, "end": 518.5600000000001, "text": "recall that officegreen is a commercial"} -->
+
+## Segmento 238 [08:36 - 08:41]
+plant company that does interior
+
+<!-- JSON: {"start": 516.56, "end": 521.4399999999999, "text": "plant company that does interior"} -->
+
+## Segmento 239 [08:38 - 08:44]
+landscaping and plant design for offices
+
+<!-- JSON: {"start": 518.56, "end": 524.3199999999999, "text": "landscaping and plant design for offices"} -->
+
+## Segmento 240 [08:41 - 08:46]
+and other commercial businesses
+
+<!-- JSON: {"start": 521.44, "end": 526.5600000000001, "text": "and other commercial businesses"} -->
+
+## Segmento 241 [08:44 - 08:49]
+we're launching our new plant service so
+
+<!-- JSON: {"start": 524.32, "end": 529.36, "text": "we're launching our new plant service so"} -->
+
+## Segmento 242 [08:46 - 08:50]
+if you recall our smart goal which must
+
+<!-- JSON: {"start": 526.56, "end": 530.8, "text": "if you recall our smart goal which must"} -->
+
+## Segmento 243 [08:49 - 08:51]
+be specific
+
+<!-- JSON: {"start": 529.36, "end": 531.839, "text": "be specific"} -->
+
+## Segmento 244 [08:50 - 08:52]
+measurable
+
+<!-- JSON: {"start": 530.8, "end": 532.959, "text": "measurable"} -->
+
+## Segmento 245 [08:51 - 08:55]
+attainable
+
+<!-- JSON: {"start": 531.839, "end": 535.36, "text": "attainable"} -->
+
+## Segmento 246 [08:52 - 08:57]
+relevant and time-bound
+
+<!-- JSON: {"start": 532.959, "end": 537.92, "text": "relevant and time-bound"} -->
+
+## Segmento 247 [08:55 - 09:00]
+is to roll out a new service to provide
+
+<!-- JSON: {"start": 535.36, "end": 540.16, "text": "is to roll out a new service to provide"} -->
+
+## Segmento 248 [08:57 - 09:02]
+office plans to top clients
+
+<!-- JSON: {"start": 537.92, "end": 542.3199999999999, "text": "office plans to top clients"} -->
+
+## Segmento 249 [09:00 - 09:04]
+by the end of the year
+
+<!-- JSON: {"start": 540.16, "end": 544.56, "text": "by the end of the year"} -->
+
+## Segmento 250 [09:02 - 09:05]
+there's a lot to do when launching a new
+
+<!-- JSON: {"start": 542.32, "end": 545.7600000000001, "text": "there's a lot to do when launching a new"} -->
+
+## Segmento 251 [09:04 - 09:08]
+service
+
+<!-- JSON: {"start": 544.56, "end": 548.16, "text": "service"} -->
+
+## Segmento 252 [09:05 - 09:09]
+plants need to be ordered and delivered
+
+<!-- JSON: {"start": 545.76, "end": 549.68, "text": "plants need to be ordered and delivered"} -->
+
+## Segmento 253 [09:08 - 09:12]
+every few days
+
+<!-- JSON: {"start": 548.16, "end": 552.0799999999999, "text": "every few days"} -->
+
+## Segmento 254 [09:09 - 09:14]
+new clients will need to be familiarized
+
+<!-- JSON: {"start": 549.68, "end": 554.959, "text": "new clients will need to be familiarized"} -->
+
+## Segmento 255 [09:12 - 09:16]
+with office screen and its procedures
+
+<!-- JSON: {"start": 552.08, "end": 556.9590000000001, "text": "with office screen and its procedures"} -->
+
+## Segmento 256 [09:14 - 09:19]
+and there will be ongoing updates to the
+
+<!-- JSON: {"start": 554.959, "end": 559.3599999999999, "text": "and there will be ongoing updates to the"} -->
+
+## Segmento 257 [09:16 - 09:20]
+website and app for office screens
+
+<!-- JSON: {"start": 556.959, "end": 560.2399999999999, "text": "website and app for office screens"} -->
+
+## Segmento 258 [09:19 - 09:22]
+launch
+
+<!-- JSON: {"start": 559.36, "end": 562.32, "text": "launch"} -->
+
+## Segmento 259 [09:20 - 09:23]
+our project sponsor is the director of
+
+<!-- JSON: {"start": 560.24, "end": 563.36, "text": "our project sponsor is the director of"} -->
+
+## Segmento 260 [09:22 - 09:25]
+product
+
+<!-- JSON: {"start": 562.32, "end": 565.36, "text": "product"} -->
+
+## Segmento 261 [09:23 - 09:27]
+they approve the project's budget and
+
+<!-- JSON: {"start": 563.36, "end": 567.519, "text": "they approve the project's budget and"} -->
+
+## Segmento 262 [09:25 - 09:28]
+ensure that everything stays aligned to
+
+<!-- JSON: {"start": 565.36, "end": 568.5600000000001, "text": "ensure that everything stays aligned to"} -->
+
+## Segmento 263 [09:27 - 09:31]
+the vision
+
+<!-- JSON: {"start": 567.519, "end": 571.36, "text": "the vision"} -->
+
+## Segmento 264 [09:28 - 09:33]
+which in this case is that inexpensive
+
+<!-- JSON: {"start": 568.56, "end": 573.5999999999999, "text": "which in this case is that inexpensive"} -->
+
+## Segmento 265 [09:31 - 09:35]
+and easy to maintain live plans are
+
+<!-- JSON: {"start": 571.36, "end": 575.839, "text": "and easy to maintain live plans are"} -->
+
+## Segmento 266 [09:33 - 09:38]
+provided in order to improve the
+
+<!-- JSON: {"start": 573.6, "end": 578.72, "text": "provided in order to improve the"} -->
+
+## Segmento 267 [09:35 - 09:41]
+employee work environments
+
+<!-- JSON: {"start": 575.839, "end": 581.12, "text": "employee work environments"} -->
+
+## Segmento 268 [09:38 - 09:42]
+the teams made up of people from across
+
+<!-- JSON: {"start": 578.72, "end": 582.9590000000001, "text": "the teams made up of people from across"} -->
+
+## Segmento 269 [09:41 - 09:45]
+departments and they're all working
+
+<!-- JSON: {"start": 581.12, "end": 585.36, "text": "departments and they're all working"} -->
+
+## Segmento 270 [09:42 - 09:48]
+together to support the project
+
+<!-- JSON: {"start": 582.959, "end": 588.0, "text": "together to support the project"} -->
+
+## Segmento 271 [09:45 - 09:50]
+for example the marketing department has
+
+<!-- JSON: {"start": 585.36, "end": 590.24, "text": "for example the marketing department has"} -->
+
+## Segmento 272 [09:48 - 09:51]
+assigned some people to the team because
+
+<!-- JSON: {"start": 588.0, "end": 591.92, "text": "assigned some people to the team because"} -->
+
+## Segmento 273 [09:50 - 09:53]
+they'll need to tell customers about
+
+<!-- JSON: {"start": 590.24, "end": 593.92, "text": "they'll need to tell customers about"} -->
+
+## Segmento 274 [09:51 - 09:56]
+this new service
+
+<!-- JSON: {"start": 591.92, "end": 596.64, "text": "this new service"} -->
+
+## Segmento 275 [09:53 - 09:59]
+on this project the landscape designer
+
+<!-- JSON: {"start": 593.92, "end": 599.36, "text": "on this project the landscape designer"} -->
+
+## Segmento 276 [09:56 - 10:01]
+is also the website designer
+
+<!-- JSON: {"start": 596.64, "end": 601.12, "text": "is also the website designer"} -->
+
+## Segmento 277 [09:59 - 10:03]
+this is an example of where a team
+
+<!-- JSON: {"start": 599.36, "end": 603.6800000000001, "text": "this is an example of where a team"} -->
+
+## Segmento 278 [10:01 - 10:04]
+member plays more than one role
+
+<!-- JSON: {"start": 601.12, "end": 604.8, "text": "member plays more than one role"} -->
+
+## Segmento 279 [10:03 - 10:06]
+and you
+
+<!-- JSON: {"start": 603.68, "end": 606.8, "text": "and you"} -->
+
+## Segmento 280 [10:04 - 10:09]
+you're the project manager
+
+<!-- JSON: {"start": 604.8, "end": 609.4399999999999, "text": "you're the project manager"} -->
+
+## Segmento 281 [10:06 - 10:12]
+you're the one managing the information
+
+<!-- JSON: {"start": 606.8, "end": 612.24, "text": "you're the one managing the information"} -->
+
+## Segmento 282 [10:09 - 10:14]
+people and schedule to carry this
+
+<!-- JSON: {"start": 609.44, "end": 614.5600000000001, "text": "people and schedule to carry this"} -->
+
+## Segmento 283 [10:12 - 10:17]
+project to a successful landing our
+
+<!-- JSON: {"start": 612.24, "end": 617.36, "text": "project to a successful landing our"} -->
+
+## Segmento 284 [10:14 - 10:18]
+customers for this project are buyers at
+
+<!-- JSON: {"start": 614.56, "end": 618.399, "text": "customers for this project are buyers at"} -->
+
+## Segmento 285 [10:17 - 10:20]
+offices
+
+<!-- JSON: {"start": 617.36, "end": 620.48, "text": "offices"} -->
+
+## Segmento 286 [10:18 - 10:22]
+who might be interested in office screen
+
+<!-- JSON: {"start": 618.399, "end": 622.0, "text": "who might be interested in office screen"} -->
+
+## Segmento 287 [10:20 - 10:24]
+services
+
+<!-- JSON: {"start": 620.48, "end": 624.72, "text": "services"} -->
+
+## Segmento 288 [10:22 - 10:26]
+such as office managers or procurement
+
+<!-- JSON: {"start": 622.0, "end": 626.16, "text": "such as office managers or procurement"} -->
+
+## Segmento 289 [10:24 - 10:29]
+teams
+
+<!-- JSON: {"start": 624.72, "end": 629.2, "text": "teams"} -->
+
+## Segmento 290 [10:26 - 10:31]
+however the users are the employees who
+
+<!-- JSON: {"start": 626.16, "end": 631.6, "text": "however the users are the employees who"} -->
+
+## Segmento 291 [10:29 - 10:34]
+work at the offices because they're the
+
+<!-- JSON: {"start": 629.2, "end": 634.5600000000001, "text": "work at the offices because they're the"} -->
+
+## Segmento 292 [10:31 - 10:36]
+ones who enjoy the plants
+
+<!-- JSON: {"start": 631.6, "end": 636.0, "text": "ones who enjoy the plants"} -->
+
+## Segmento 293 [10:34 - 10:37]
+and finally
+
+<!-- JSON: {"start": 634.56, "end": 637.5189999999999, "text": "and finally"} -->
+
+## Segmento 294 [10:36 - 10:39]
+all of these people are project
+
+<!-- JSON: {"start": 636.0, "end": 639.519, "text": "all of these people are project"} -->
+
+## Segmento 295 [10:37 - 10:41]
+stakeholders
+
+<!-- JSON: {"start": 637.519, "end": 641.839, "text": "stakeholders"} -->
+
+## Segmento 296 [10:39 - 10:43]
+secondary stakeholders won't play active
+
+<!-- JSON: {"start": 639.519, "end": 643.839, "text": "secondary stakeholders won't play active"} -->
+
+## Segmento 297 [10:41 - 10:45]
+roles throughout all phases of the
+
+<!-- JSON: {"start": 641.839, "end": 645.0400000000001, "text": "roles throughout all phases of the"} -->
+
+## Segmento 298 [10:43 - 10:47]
+project
+
+<!-- JSON: {"start": 643.839, "end": 647.2790000000001, "text": "project"} -->
+
+## Segmento 299 [10:45 - 10:49]
+but still need to be informed as they
+
+<!-- JSON: {"start": 645.04, "end": 649.12, "text": "but still need to be informed as they"} -->
+
+## Segmento 300 [10:47 - 10:50]
+are a component of what the project
+
+<!-- JSON: {"start": 647.279, "end": 650.72, "text": "are a component of what the project"} -->
+
+## Segmento 301 [10:49 - 10:53]
+needs to succeed
+
+<!-- JSON: {"start": 649.12, "end": 653.44, "text": "needs to succeed"} -->
+
+## Segmento 302 [10:50 - 10:56]
+for example these include office screens
+
+<!-- JSON: {"start": 650.72, "end": 656.1600000000001, "text": "for example these include office screens"} -->
+
+## Segmento 303 [10:53 - 10:57]
+investors who are helping to fund the
+
+<!-- JSON: {"start": 653.44, "end": 657.6800000000001, "text": "investors who are helping to fund the"} -->
+
+## Segmento 304 [10:56 - 10:59]
+new service launch
+
+<!-- JSON: {"start": 656.16, "end": 659.92, "text": "new service launch"} -->
+
+## Segmento 305 [10:57 - 11:02]
+and the office screen receptionist who
+
+<!-- JSON: {"start": 657.68, "end": 662.0, "text": "and the office screen receptionist who"} -->
+
+## Segmento 306 [10:59 - 11:06]
+will answer a lot of customer questions
+
+<!-- JSON: {"start": 659.92, "end": 666.3199999999999, "text": "will answer a lot of customer questions"} -->
+
+## Segmento 307 [11:02 - 11:06]
+about the new service once it's launched
+
+<!-- JSON: {"start": 662.0, "end": 666.32, "text": "about the new service once it's launched"} -->
+
+## Segmento 308 [11:07 - 11:11]
+[Music]
+
+<!-- JSON: {"start": 667.98, "end": 671.36, "text": "[Music]"} -->
+
+## Segmento 309 [11:09 - 11:13]
+primary stakeholders are people who will
+
+<!-- JSON: {"start": 669.36, "end": 673.12, "text": "primary stakeholders are people who will"} -->
+
+## Segmento 310 [11:11 - 11:14]
+benefit directly from the project
+
+<!-- JSON: {"start": 671.36, "end": 674.48, "text": "benefit directly from the project"} -->
+
+## Segmento 311 [11:13 - 11:16]
+success
+
+<!-- JSON: {"start": 673.12, "end": 676.399, "text": "success"} -->
+
+## Segmento 312 [11:14 - 11:18]
+while secondary stakeholders are
+
+<!-- JSON: {"start": 674.48, "end": 678.399, "text": "while secondary stakeholders are"} -->
+
+## Segmento 313 [11:16 - 11:19]
+indirectly impacted by the project's
+
+<!-- JSON: {"start": 676.399, "end": 679.76, "text": "indirectly impacted by the project's"} -->
+
+## Segmento 314 [11:18 - 11:21]
+success
+
+<!-- JSON: {"start": 678.399, "end": 681.36, "text": "success"} -->
+
+## Segmento 315 [11:19 - 11:24]
+having all these different people
+
+<!-- JSON: {"start": 679.76, "end": 684.24, "text": "having all these different people"} -->
+
+## Segmento 316 [11:21 - 11:26]
+involved on a project can get confusing
+
+<!-- JSON: {"start": 681.36, "end": 686.16, "text": "involved on a project can get confusing"} -->
+
+## Segmento 317 [11:24 - 11:28]
+and that's where stakeholder analysis
+
+<!-- JSON: {"start": 684.24, "end": 688.16, "text": "and that's where stakeholder analysis"} -->
+
+## Segmento 318 [11:26 - 11:30]
+comes in handy
+
+<!-- JSON: {"start": 686.16, "end": 690.64, "text": "comes in handy"} -->
+
+## Segmento 319 [11:28 - 11:32]
+this is a visual representation of all
+
+<!-- JSON: {"start": 688.16, "end": 692.16, "text": "this is a visual representation of all"} -->
+
+## Segmento 320 [11:30 - 11:34]
+the stakeholders
+
+<!-- JSON: {"start": 690.64, "end": 694.56, "text": "the stakeholders"} -->
+
+## Segmento 321 [11:32 - 11:37]
+it helps you avoid surprises
+
+<!-- JSON: {"start": 692.16, "end": 697.279, "text": "it helps you avoid surprises"} -->
+
+## Segmento 322 [11:34 - 11:39]
+build necessary partnerships and ensure
+
+<!-- JSON: {"start": 694.56, "end": 699.8389999999999, "text": "build necessary partnerships and ensure"} -->
+
+## Segmento 323 [11:37 - 11:41]
+you're involving the right people at the
+
+<!-- JSON: {"start": 697.279, "end": 701.36, "text": "you're involving the right people at the"} -->
+
+## Segmento 324 [11:39 - 11:42]
+right time
+
+<!-- JSON: {"start": 699.839, "end": 702.8000000000001, "text": "right time"} -->
+
+## Segmento 325 [11:41 - 11:45]
+when done well
+
+<!-- JSON: {"start": 701.36, "end": 705.2, "text": "when done well"} -->
+
+## Segmento 326 [11:42 - 11:47]
+your stakeholder analysis helps you see
+
+<!-- JSON: {"start": 702.8, "end": 707.5999999999999, "text": "your stakeholder analysis helps you see"} -->
+
+## Segmento 327 [11:45 - 11:49]
+all the opportunities for success and
+
+<!-- JSON: {"start": 705.2, "end": 709.279, "text": "all the opportunities for success and"} -->
+
+## Segmento 328 [11:47 - 11:51]
+the potential risks
+
+<!-- JSON: {"start": 707.6, "end": 711.36, "text": "the potential risks"} -->
+
+## Segmento 329 [11:49 - 11:54]
+it illustrates which stakeholders are
+
+<!-- JSON: {"start": 709.279, "end": 714.48, "text": "it illustrates which stakeholders are"} -->
+
+## Segmento 330 [11:51 - 11:56]
+taking on which responsibilities
+
+<!-- JSON: {"start": 711.36, "end": 716.8000000000001, "text": "taking on which responsibilities"} -->
+
+## Segmento 331 [11:54 - 11:59]
+and it can help you include the right
+
+<!-- JSON: {"start": 714.48, "end": 719.6, "text": "and it can help you include the right"} -->
+
+## Segmento 332 [11:56 - 12:01]
+people in important conversations
+
+<!-- JSON: {"start": 716.8, "end": 721.68, "text": "people in important conversations"} -->
+
+## Segmento 333 [11:59 - 12:04]
+which is key to getting the support you
+
+<!-- JSON: {"start": 719.6, "end": 724.88, "text": "which is key to getting the support you"} -->
+
+## Segmento 334 [12:01 - 12:07]
+need throughout the project
+
+<!-- JSON: {"start": 721.68, "end": 727.12, "text": "need throughout the project"} -->
+
+## Segmento 335 [12:04 - 12:09]
+there are three key steps to kicking off
+
+<!-- JSON: {"start": 724.88, "end": 729.4399999999999, "text": "there are three key steps to kicking off"} -->
+
+## Segmento 336 [12:07 - 12:10]
+a stakeholder analysis
+
+<!-- JSON: {"start": 727.12, "end": 730.48, "text": "a stakeholder analysis"} -->
+
+## Segmento 337 [12:09 - 12:12]
+first
+
+<!-- JSON: {"start": 729.44, "end": 732.32, "text": "first"} -->
+
+## Segmento 338 [12:10 - 12:14]
+make a list of all the stakeholders that
+
+<!-- JSON: {"start": 730.48, "end": 734.0, "text": "make a list of all the stakeholders that"} -->
+
+## Segmento 339 [12:12 - 12:16]
+the project impacts
+
+<!-- JSON: {"start": 732.32, "end": 736.5600000000001, "text": "the project impacts"} -->
+
+## Segmento 340 [12:14 - 12:18]
+then determine the level of interest and
+
+<!-- JSON: {"start": 734.0, "end": 738.8, "text": "then determine the level of interest and"} -->
+
+## Segmento 341 [12:16 - 12:20]
+influence for each stakeholder and
+
+<!-- JSON: {"start": 736.56, "end": 740.7199999999999, "text": "influence for each stakeholder and"} -->
+
+## Segmento 342 [12:18 - 12:23]
+finally assess their ability to
+
+<!-- JSON: {"start": 738.8, "end": 743.1999999999999, "text": "finally assess their ability to"} -->
+
+## Segmento 343 [12:20 - 12:25]
+participate and find ways to involve
+
+<!-- JSON: {"start": 740.72, "end": 745.6, "text": "participate and find ways to involve"} -->
+
+## Segmento 344 [12:23 - 12:28]
+them in the second step
+
+<!-- JSON: {"start": 743.2, "end": 748.32, "text": "them in the second step"} -->
+
+## Segmento 345 [12:25 - 12:31]
+we talk about influence and interests
+
+<!-- JSON: {"start": 745.6, "end": 751.6800000000001, "text": "we talk about influence and interests"} -->
+
+## Segmento 346 [12:28 - 12:34]
+what do those terms mean here
+
+<!-- JSON: {"start": 748.32, "end": 754.399, "text": "what do those terms mean here"} -->
+
+## Segmento 347 [12:31 - 12:36]
+influence measures how much power a
+
+<!-- JSON: {"start": 751.68, "end": 756.56, "text": "influence measures how much power a"} -->
+
+## Segmento 348 [12:34 - 12:39]
+stakeholder has and how much the
+
+<!-- JSON: {"start": 754.399, "end": 759.12, "text": "stakeholder has and how much the"} -->
+
+## Segmento 349 [12:36 - 12:40]
+stakeholders actions affect the project
+
+<!-- JSON: {"start": 756.56, "end": 760.6389999999999, "text": "stakeholders actions affect the project"} -->
+
+## Segmento 350 [12:39 - 12:42]
+outcome
+
+<!-- JSON: {"start": 759.12, "end": 762.72, "text": "outcome"} -->
+
+## Segmento 351 [12:40 - 12:45]
+in our office screen example the
+
+<!-- JSON: {"start": 760.639, "end": 765.12, "text": "in our office screen example the"} -->
+
+## Segmento 352 [12:42 - 12:47]
+director of product who first initiated
+
+<!-- JSON: {"start": 762.72, "end": 767.36, "text": "director of product who first initiated"} -->
+
+## Segmento 353 [12:45 - 12:49]
+the project and oversees new products
+
+<!-- JSON: {"start": 765.12, "end": 769.68, "text": "the project and oversees new products"} -->
+
+## Segmento 354 [12:47 - 12:50]
+and services has a huge amount of
+
+<!-- JSON: {"start": 767.36, "end": 770.88, "text": "and services has a huge amount of"} -->
+
+## Segmento 355 [12:49 - 12:53]
+influence
+
+<!-- JSON: {"start": 769.68, "end": 773.519, "text": "influence"} -->
+
+## Segmento 356 [12:50 - 12:56]
+while the vendor providing the greenery
+
+<!-- JSON: {"start": 770.88, "end": 776.0, "text": "while the vendor providing the greenery"} -->
+
+## Segmento 357 [12:53 - 12:58]
+has less influence
+
+<!-- JSON: {"start": 773.519, "end": 778.16, "text": "has less influence"} -->
+
+## Segmento 358 [12:56 - 12:59]
+interest is pretty much what it sounds
+
+<!-- JSON: {"start": 776.0, "end": 779.279, "text": "interest is pretty much what it sounds"} -->
+
+## Segmento 359 [12:58 - 13:00]
+like
+
+<!-- JSON: {"start": 778.16, "end": 780.56, "text": "like"} -->
+
+## Segmento 360 [12:59 - 13:02]
+how much are the needs of the
+
+<!-- JSON: {"start": 779.279, "end": 782.48, "text": "how much are the needs of the"} -->
+
+## Segmento 361 [13:00 - 13:04]
+stakeholder affected by project
+
+<!-- JSON: {"start": 780.56, "end": 784.7199999999999, "text": "stakeholder affected by project"} -->
+
+## Segmento 362 [13:02 - 13:07]
+operations and outcomes
+
+<!-- JSON: {"start": 782.48, "end": 787.279, "text": "operations and outcomes"} -->
+
+## Segmento 363 [13:04 - 13:09]
+for example officegreen's human
+
+<!-- JSON: {"start": 784.72, "end": 789.519, "text": "for example officegreen's human"} -->
+
+## Segmento 364 [13:07 - 13:11]
+resources department might not have as
+
+<!-- JSON: {"start": 787.279, "end": 791.519, "text": "resources department might not have as"} -->
+
+## Segmento 365 [13:09 - 13:13]
+much interest in the product launch as
+
+<!-- JSON: {"start": 789.519, "end": 793.519, "text": "much interest in the product launch as"} -->
+
+## Segmento 366 [13:11 - 13:16]
+the sales department does
+
+<!-- JSON: {"start": 791.519, "end": 796.48, "text": "the sales department does"} -->
+
+## Segmento 367 [13:13 - 13:17]
+the power grid is a super useful two by
+
+<!-- JSON: {"start": 793.519, "end": 797.519, "text": "the power grid is a super useful two by"} -->
+
+## Segmento 368 [13:16 - 13:19]
+two grid
+
+<!-- JSON: {"start": 796.48, "end": 799.2, "text": "two grid"} -->
+
+## Segmento 369 [13:17 - 13:20]
+used for conducting a stakeholder
+
+<!-- JSON: {"start": 797.519, "end": 800.88, "text": "used for conducting a stakeholder"} -->
+
+## Segmento 370 [13:19 - 13:23]
+analysis
+
+<!-- JSON: {"start": 799.2, "end": 803.0400000000001, "text": "analysis"} -->
+
+## Segmento 371 [13:20 - 13:25]
+we use the power grid to assign each
+
+<!-- JSON: {"start": 800.88, "end": 805.04, "text": "we use the power grid to assign each"} -->
+
+## Segmento 372 [13:23 - 13:26]
+stakeholder's level of importance to the
+
+<!-- JSON: {"start": 803.04, "end": 806.079, "text": "stakeholder's level of importance to the"} -->
+
+## Segmento 373 [13:25 - 13:28]
+project
+
+<!-- JSON: {"start": 805.04, "end": 808.56, "text": "project"} -->
+
+## Segmento 374 [13:26 - 13:30]
+measuring their interest and influence
+
+<!-- JSON: {"start": 806.079, "end": 810.6389999999999, "text": "measuring their interest and influence"} -->
+
+## Segmento 375 [13:28 - 13:33]
+the position of the stakeholder on the
+
+<!-- JSON: {"start": 808.56, "end": 813.1199999999999, "text": "the position of the stakeholder on the"} -->
+
+## Segmento 376 [13:30 - 13:35]
+grid usually determines their active
+
+<!-- JSON: {"start": 810.639, "end": 815.12, "text": "grid usually determines their active"} -->
+
+## Segmento 377 [13:33 - 13:37]
+role in the project
+
+<!-- JSON: {"start": 813.12, "end": 817.519, "text": "role in the project"} -->
+
+## Segmento 378 [13:35 - 13:39]
+the higher the interest and influence
+
+<!-- JSON: {"start": 815.12, "end": 819.6, "text": "the higher the interest and influence"} -->
+
+## Segmento 379 [13:37 - 13:41]
+the more important the stakeholder is to
+
+<!-- JSON: {"start": 817.519, "end": 821.76, "text": "the more important the stakeholder is to"} -->
+
+## Segmento 380 [13:39 - 13:44]
+the project's success
+
+<!-- JSON: {"start": 819.6, "end": 824.24, "text": "the project's success"} -->
+
+## Segmento 381 [13:41 - 13:47]
+without their support it's unlikely that
+
+<!-- JSON: {"start": 821.76, "end": 827.76, "text": "without their support it's unlikely that"} -->
+
+## Segmento 382 [13:44 - 13:52]
+the project will successfully land
+
+<!-- JSON: {"start": 824.24, "end": 832.0, "text": "the project will successfully land"} -->
+
+## Segmento 383 [13:47 - 13:54]
+these people are key stakeholders
+
+<!-- JSON: {"start": 827.76, "end": 834.079, "text": "these people are key stakeholders"} -->
+
+## Segmento 384 [13:52 - 13:56]
+now that you have a better idea of each
+
+<!-- JSON: {"start": 832.0, "end": 836.48, "text": "now that you have a better idea of each"} -->
+
+## Segmento 385 [13:54 - 14:00]
+stakeholder's position on the team
+
+<!-- JSON: {"start": 834.079, "end": 840.0, "text": "stakeholder's position on the team"} -->
+
+## Segmento 386 [13:56 - 14:01]
+you can plan how to best manage everyone
+
+<!-- JSON: {"start": 836.48, "end": 841.6, "text": "you can plan how to best manage everyone"} -->
+
+## Segmento 387 [14:00 - 14:03]
+there are four different techniques you
+
+<!-- JSON: {"start": 840.0, "end": 843.839, "text": "there are four different techniques you"} -->
+
+## Segmento 388 [14:01 - 14:05]
+can use for managing stakeholders the
+
+<!-- JSON: {"start": 841.6, "end": 845.839, "text": "can use for managing stakeholders the"} -->
+
+## Segmento 389 [14:03 - 14:08]
+first group of stakeholders are the key
+
+<!-- JSON: {"start": 843.839, "end": 848.639, "text": "first group of stakeholders are the key"} -->
+
+## Segmento 390 [14:05 - 14:10]
+players or key stakeholders
+
+<!-- JSON: {"start": 845.839, "end": 850.9590000000001, "text": "players or key stakeholders"} -->
+
+## Segmento 391 [14:08 - 14:12]
+you find these people in the top right
+
+<!-- JSON: {"start": 848.639, "end": 852.8, "text": "you find these people in the top right"} -->
+
+## Segmento 392 [14:10 - 14:15]
+corner of the grid
+
+<!-- JSON: {"start": 850.959, "end": 855.3599999999999, "text": "corner of the grid"} -->
+
+## Segmento 393 [14:12 - 14:17]
+to best manage key stakeholders you want
+
+<!-- JSON: {"start": 852.8, "end": 857.5999999999999, "text": "to best manage key stakeholders you want"} -->
+
+## Segmento 394 [14:15 - 14:20]
+to closely partner with them to reach
+
+<!-- JSON: {"start": 855.36, "end": 860.0790000000001, "text": "to closely partner with them to reach"} -->
+
+## Segmento 395 [14:17 - 14:22]
+the desired outcomes
+
+<!-- JSON: {"start": 857.6, "end": 862.32, "text": "the desired outcomes"} -->
+
+## Segmento 396 [14:20 - 14:24]
+of course not everyone's a key
+
+<!-- JSON: {"start": 860.079, "end": 864.0, "text": "of course not everyone's a key"} -->
+
+## Segmento 397 [14:22 - 14:26]
+stakeholder
+
+<!-- JSON: {"start": 862.32, "end": 866.399, "text": "stakeholder"} -->
+
+## Segmento 398 [14:24 - 14:28]
+but each role even the non-key
+
+<!-- JSON: {"start": 864.0, "end": 868.839, "text": "but each role even the non-key"} -->
+
+## Segmento 399 [14:26 - 14:31]
+stakeholder gets a spot on the
+
+<!-- JSON: {"start": 866.399, "end": 871.839, "text": "stakeholder gets a spot on the"} -->
+
+## Segmento 400 [14:28 - 14:35]
+grid you find stakeholders with higher
+
+<!-- JSON: {"start": 868.839, "end": 875.2790000000001, "text": "grid you find stakeholders with higher"} -->
+
+## Segmento 401 [14:31 - 14:37]
+influence but lower interest in the top
+
+<!-- JSON: {"start": 871.839, "end": 877.6, "text": "influence but lower interest in the top"} -->
+
+## Segmento 402 [14:35 - 14:40]
+left corner of the grid
+
+<!-- JSON: {"start": 875.279, "end": 880.079, "text": "left corner of the grid"} -->
+
+## Segmento 403 [14:37 - 14:43]
+to manage these stakeholders you want to
+
+<!-- JSON: {"start": 877.6, "end": 883.279, "text": "to manage these stakeholders you want to"} -->
+
+## Segmento 404 [14:40 - 14:45]
+consult with them and meet their needs
+
+<!-- JSON: {"start": 880.079, "end": 885.5999999999999, "text": "consult with them and meet their needs"} -->
+
+## Segmento 405 [14:43 - 14:47]
+their opinions and input are important
+
+<!-- JSON: {"start": 883.279, "end": 887.36, "text": "their opinions and input are important"} -->
+
+## Segmento 406 [14:45 - 14:49]
+to the project
+
+<!-- JSON: {"start": 885.6, "end": 889.44, "text": "to the project"} -->
+
+## Segmento 407 [14:47 - 14:51]
+the director of product has high
+
+<!-- JSON: {"start": 887.36, "end": 891.92, "text": "the director of product has high"} -->
+
+## Segmento 408 [14:49 - 14:55]
+influence but may not be vested into
+
+<!-- JSON: {"start": 889.44, "end": 895.12, "text": "influence but may not be vested into"} -->
+
+## Segmento 409 [14:51 - 14:57]
+day-to-day activities and therefore will
+
+<!-- JSON: {"start": 891.92, "end": 897.04, "text": "day-to-day activities and therefore will"} -->
+
+## Segmento 410 [14:55 - 15:00]
+have a lower interest
+
+<!-- JSON: {"start": 895.12, "end": 900.0, "text": "have a lower interest"} -->
+
+## Segmento 411 [14:57 - 15:02]
+stakeholders with lower influence but
+
+<!-- JSON: {"start": 897.04, "end": 902.48, "text": "stakeholders with lower influence but"} -->
+
+## Segmento 412 [15:00 - 15:04]
+high interest are in the right bottom
+
+<!-- JSON: {"start": 900.0, "end": 904.32, "text": "high interest are in the right bottom"} -->
+
+## Segmento 413 [15:02 - 15:06]
+corner of the grid for these
+
+<!-- JSON: {"start": 902.48, "end": 906.24, "text": "corner of the grid for these"} -->
+
+## Segmento 414 [15:04 - 15:08]
+stakeholders you want to show
+
+<!-- JSON: {"start": 904.32, "end": 908.72, "text": "stakeholders you want to show"} -->
+
+## Segmento 415 [15:06 - 15:10]
+consideration for them by keeping them
+
+<!-- JSON: {"start": 906.24, "end": 910.639, "text": "consideration for them by keeping them"} -->
+
+## Segmento 416 [15:08 - 15:12]
+up to date on the project
+
+<!-- JSON: {"start": 908.72, "end": 912.48, "text": "up to date on the project"} -->
+
+## Segmento 417 [15:10 - 15:14]
+it's unlikely they'll need a say in
+
+<!-- JSON: {"start": 910.639, "end": 914.399, "text": "it's unlikely they'll need a say in"} -->
+
+## Segmento 418 [15:12 - 15:17]
+what's going on but keeping them
+
+<!-- JSON: {"start": 912.48, "end": 917.36, "text": "what's going on but keeping them"} -->
+
+## Segmento 419 [15:14 - 15:19]
+informed is important for example the
+
+<!-- JSON: {"start": 914.399, "end": 919.519, "text": "informed is important for example the"} -->
+
+## Segmento 420 [15:17 - 15:22]
+customer success team may have lower
+
+<!-- JSON: {"start": 917.36, "end": 922.0790000000001, "text": "customer success team may have lower"} -->
+
+## Segmento 421 [15:19 - 15:23]
+influence but high interest since
+
+<!-- JSON: {"start": 919.519, "end": 923.68, "text": "influence but high interest since"} -->
+
+## Segmento 422 [15:22 - 15:24]
+they'll work directly with clients on
+
+<!-- JSON: {"start": 922.079, "end": 924.959, "text": "they'll work directly with clients on"} -->
+
+## Segmento 423 [15:23 - 15:27]
+the new product
+
+<!-- JSON: {"start": 923.68, "end": 927.92, "text": "the new product"} -->
+
+## Segmento 424 [15:24 - 15:30]
+last up we have stakeholders with low
+
+<!-- JSON: {"start": 924.959, "end": 930.4799999999999, "text": "last up we have stakeholders with low"} -->
+
+## Segmento 425 [15:27 - 15:33]
+influence and low interest you'll find
+
+<!-- JSON: {"start": 927.92, "end": 933.12, "text": "influence and low interest you'll find"} -->
+
+## Segmento 426 [15:30 - 15:35]
+these in the bottom left corner they're
+
+<!-- JSON: {"start": 930.48, "end": 935.6, "text": "these in the bottom left corner they're"} -->
+
+## Segmento 427 [15:33 - 15:37]
+the least important of the stakeholders
+
+<!-- JSON: {"start": 933.12, "end": 937.12, "text": "the least important of the stakeholders"} -->
+
+## Segmento 428 [15:35 - 15:38]
+but this doesn't mean that they don't
+
+<!-- JSON: {"start": 935.6, "end": 938.24, "text": "but this doesn't mean that they don't"} -->
+
+## Segmento 429 [15:37 - 15:40]
+matter
+
+<!-- JSON: {"start": 937.12, "end": 940.079, "text": "matter"} -->
+
+## Segmento 430 [15:38 - 15:42]
+it might just be that for this
+
+<!-- JSON: {"start": 938.24, "end": 942.48, "text": "it might just be that for this"} -->
+
+## Segmento 431 [15:40 - 15:44]
+particular project they aren't as
+
+<!-- JSON: {"start": 940.079, "end": 944.0, "text": "particular project they aren't as"} -->
+
+## Segmento 432 [15:42 - 15:46]
+integral
+
+<!-- JSON: {"start": 942.48, "end": 946.5600000000001, "text": "integral"} -->
+
+## Segmento 433 [15:44 - 15:47]
+so for this project you mainly want to
+
+<!-- JSON: {"start": 944.0, "end": 947.92, "text": "so for this project you mainly want to"} -->
+
+## Segmento 434 [15:46 - 15:49]
+monitor them
+
+<!-- JSON: {"start": 946.56, "end": 949.68, "text": "monitor them"} -->
+
+## Segmento 435 [15:47 - 15:51]
+keeping them in the know
+
+<!-- JSON: {"start": 947.92, "end": 951.36, "text": "keeping them in the know"} -->
+
+## Segmento 436 [15:49 - 15:53]
+creating a grid like this is an
+
+<!-- JSON: {"start": 949.68, "end": 953.199, "text": "creating a grid like this is an"} -->
+
+## Segmento 437 [15:51 - 15:56]
+effective way to track who should be
+
+<!-- JSON: {"start": 951.36, "end": 956.24, "text": "effective way to track who should be"} -->
+
+## Segmento 438 [15:53 - 15:58]
+communicated with and when
+
+<!-- JSON: {"start": 953.199, "end": 958.8, "text": "communicated with and when"} -->
+
+## Segmento 439 [15:56 - 16:01]
+this grid here is an example of how that
+
+<!-- JSON: {"start": 956.24, "end": 961.199, "text": "this grid here is an example of how that"} -->
+
+## Segmento 440 [15:58 - 16:03]
+might play out depending on the project
+
+<!-- JSON: {"start": 958.8, "end": 963.4399999999999, "text": "might play out depending on the project"} -->
+
+## Segmento 441 [16:01 - 16:05]
+and the stakeholders you may also want
+
+<!-- JSON: {"start": 961.199, "end": 965.4399999999999, "text": "and the stakeholders you may also want"} -->
+
+## Segmento 442 [16:03 - 16:07]
+to create a steering committee made up
+
+<!-- JSON: {"start": 963.44, "end": 967.44, "text": "to create a steering committee made up"} -->
+
+## Segmento 443 [16:05 - 16:09]
+of a high influence and high interest
+
+<!-- JSON: {"start": 965.44, "end": 969.1990000000001, "text": "of a high influence and high interest"} -->
+
+## Segmento 444 [16:07 - 16:11]
+stakeholders
+
+<!-- JSON: {"start": 967.44, "end": 971.36, "text": "stakeholders"} -->
+
+## Segmento 445 [16:09 - 16:14]
+these people will be the most senior
+
+<!-- JSON: {"start": 969.199, "end": 974.4799999999999, "text": "these people will be the most senior"} -->
+
+## Segmento 446 [16:11 - 16:16]
+decision making body on any project
+
+<!-- JSON: {"start": 971.36, "end": 976.24, "text": "decision making body on any project"} -->
+
+## Segmento 447 [16:14 - 16:18]
+they have the authority to make changes
+
+<!-- JSON: {"start": 974.48, "end": 978.48, "text": "they have the authority to make changes"} -->
+
+## Segmento 448 [16:16 - 16:21]
+to budget and approve updates to
+
+<!-- JSON: {"start": 976.24, "end": 981.199, "text": "to budget and approve updates to"} -->
+
+## Segmento 449 [16:18 - 16:23]
+timeline or scope the project manager
+
+<!-- JSON: {"start": 978.48, "end": 983.12, "text": "timeline or scope the project manager"} -->
+
+## Segmento 450 [16:21 - 16:24]
+isn't a member of the committee but
+
+<!-- JSON: {"start": 981.199, "end": 984.88, "text": "isn't a member of the committee but"} -->
+
+## Segmento 451 [16:23 - 16:27]
+they're responsible for bringing the
+
+<!-- JSON: {"start": 983.12, "end": 987.04, "text": "they're responsible for bringing the"} -->
+
+## Segmento 452 [16:24 - 16:29]
+right project information to the
+
+<!-- JSON: {"start": 984.88, "end": 989.279, "text": "right project information to the"} -->
+
+## Segmento 453 [16:27 - 16:31]
+steering committee so that decisions can
+
+<!-- JSON: {"start": 987.04, "end": 991.36, "text": "steering committee so that decisions can"} -->
+
+## Segmento 454 [16:29 - 16:33]
+be quickly made
+
+<!-- JSON: {"start": 989.279, "end": 993.12, "text": "be quickly made"} -->
+
+## Segmento 455 [16:31 - 16:35]
+how you engage your stakeholders from
+
+<!-- JSON: {"start": 991.36, "end": 995.36, "text": "how you engage your stakeholders from"} -->
+
+## Segmento 456 [16:33 - 16:37]
+this point on depends on your particular
+
+<!-- JSON: {"start": 993.12, "end": 997.04, "text": "this point on depends on your particular"} -->
+
+## Segmento 457 [16:35 - 16:38]
+situation
+
+<!-- JSON: {"start": 995.36, "end": 998.72, "text": "situation"} -->
+
+## Segmento 458 [16:37 - 16:41]
+there are different ways to involve each
+
+<!-- JSON: {"start": 997.04, "end": 1001.199, "text": "there are different ways to involve each"} -->
+
+## Segmento 459 [16:38 - 16:43]
+stakeholder and you have to be strategic
+
+<!-- JSON: {"start": 998.72, "end": 1003.519, "text": "stakeholder and you have to be strategic"} -->
+
+## Segmento 460 [16:41 - 16:46]
+to get helpful and relevant input from
+
+<!-- JSON: {"start": 1001.199, "end": 1006.079, "text": "to get helpful and relevant input from"} -->
+
+## Segmento 461 [16:43 - 16:47]
+the right people at the right time you
+
+<!-- JSON: {"start": 1003.519, "end": 1007.92, "text": "the right people at the right time you"} -->
+
+## Segmento 462 [16:46 - 16:49]
+want to meet with some stakeholders
+
+<!-- JSON: {"start": 1006.079, "end": 1009.5999999999999, "text": "want to meet with some stakeholders"} -->
+
+## Segmento 463 [16:47 - 16:51]
+every single day
+
+<!-- JSON: {"start": 1007.92, "end": 1011.8389999999999, "text": "every single day"} -->
+
+## Segmento 464 [16:49 - 16:54]
+and others you'll just send periodic
+
+<!-- JSON: {"start": 1009.6, "end": 1014.5600000000001, "text": "and others you'll just send periodic"} -->
+
+## Segmento 465 [16:51 - 16:56]
+updates to stakeholder buy-in is the
+
+<!-- JSON: {"start": 1011.839, "end": 1016.399, "text": "updates to stakeholder buy-in is the"} -->
+
+## Segmento 466 [16:54 - 16:58]
+process of involving these people in
+
+<!-- JSON: {"start": 1014.56, "end": 1018.7199999999999, "text": "process of involving these people in"} -->
+
+## Segmento 467 [16:56 - 17:01]
+decision-making to hopefully reach a
+
+<!-- JSON: {"start": 1016.399, "end": 1021.12, "text": "decision-making to hopefully reach a"} -->
+
+## Segmento 468 [16:58 - 17:02]
+broader consensus on the organization's
+
+<!-- JSON: {"start": 1018.72, "end": 1022.399, "text": "broader consensus on the organization's"} -->
+
+## Segmento 469 [17:01 - 17:04]
+future
+
+<!-- JSON: {"start": 1021.12, "end": 1024.319, "text": "future"} -->
+
+## Segmento 470 [17:02 - 17:06]
+to get stakeholders to buy in on the
+
+<!-- JSON: {"start": 1022.399, "end": 1026.64, "text": "to get stakeholders to buy in on the"} -->
+
+## Segmento 471 [17:04 - 17:08]
+project you have to pay particular
+
+<!-- JSON: {"start": 1024.319, "end": 1028.319, "text": "project you have to pay particular"} -->
+
+## Segmento 472 [17:06 - 17:10]
+attention to your high impact
+
+<!-- JSON: {"start": 1026.64, "end": 1030.5590000000002, "text": "attention to your high impact"} -->
+
+## Segmento 473 [17:08 - 17:11]
+stakeholders and make sure they feel
+
+<!-- JSON: {"start": 1028.319, "end": 1031.76, "text": "stakeholders and make sure they feel"} -->
+
+## Segmento 474 [17:10 - 17:13]
+looped in
+
+<!-- JSON: {"start": 1030.559, "end": 1033.439, "text": "looped in"} -->
+
+## Segmento 475 [17:11 - 17:15]
+you want to explain to them how the
+
+<!-- JSON: {"start": 1031.76, "end": 1035.439, "text": "you want to explain to them how the"} -->
+
+## Segmento 476 [17:13 - 17:16]
+project will help them achieve their
+
+<!-- JSON: {"start": 1033.439, "end": 1036.64, "text": "project will help them achieve their"} -->
+
+## Segmento 477 [17:15 - 17:18]
+goals
+
+<!-- JSON: {"start": 1035.439, "end": 1038.559, "text": "goals"} -->
+
+## Segmento 478 [17:16 - 17:21]
+and you want to have their support later
+
+<!-- JSON: {"start": 1036.64, "end": 1041.679, "text": "and you want to have their support later"} -->
+
+## Segmento 479 [17:18 - 17:23]
+on if any issues come up
+
+<!-- JSON: {"start": 1038.559, "end": 1043.36, "text": "on if any issues come up"} -->
+
+## Segmento 480 [17:21 - 17:24]
+here are some important things to keep
+
+<!-- JSON: {"start": 1041.679, "end": 1044.799, "text": "here are some important things to keep"} -->
+
+## Segmento 481 [17:23 - 17:27]
+in mind when communicating with
+
+<!-- JSON: {"start": 1043.36, "end": 1047.12, "text": "in mind when communicating with"} -->
+
+## Segmento 482 [17:24 - 17:28]
+stakeholders if you have one main
+
+<!-- JSON: {"start": 1044.799, "end": 1048.6399999999999, "text": "stakeholders if you have one main"} -->
+
+## Segmento 483 [17:27 - 17:30]
+stakeholder
+
+<!-- JSON: {"start": 1047.12, "end": 1050.8799999999999, "text": "stakeholder"} -->
+
+## Segmento 484 [17:28 - 17:32]
+that stakeholder is likely to be highly
+
+<!-- JSON: {"start": 1048.64, "end": 1052.7990000000002, "text": "that stakeholder is likely to be highly"} -->
+
+## Segmento 485 [17:30 - 17:34]
+influential and needs constant
+
+<!-- JSON: {"start": 1050.88, "end": 1054.0800000000002, "text": "influential and needs constant"} -->
+
+## Segmento 486 [17:32 - 17:36]
+communication
+
+<!-- JSON: {"start": 1052.799, "end": 1056.24, "text": "communication"} -->
+
+## Segmento 487 [17:34 - 17:38]
+but if you're on a larger project with
+
+<!-- JSON: {"start": 1054.08, "end": 1058.08, "text": "but if you're on a larger project with"} -->
+
+## Segmento 488 [17:36 - 17:40]
+numerous stakeholders
+
+<!-- JSON: {"start": 1056.24, "end": 1060.08, "text": "numerous stakeholders"} -->
+
+## Segmento 489 [17:38 - 17:42]
+they won't be quite as involved in the
+
+<!-- JSON: {"start": 1058.08, "end": 1062.6399999999999, "text": "they won't be quite as involved in the"} -->
+
+## Segmento 490 [17:40 - 17:44]
+day-to-day tasks for stakeholders who
+
+<!-- JSON: {"start": 1060.08, "end": 1064.84, "text": "day-to-day tasks for stakeholders who"} -->
+
+## Segmento 491 [17:42 - 17:48]
+need time to make decisions about the
+
+<!-- JSON: {"start": 1062.64, "end": 1068.72, "text": "need time to make decisions about the"} -->
+
+## Segmento 492 [17:44 - 17:51]
+project over communicate early on
+
+<!-- JSON: {"start": 1064.84, "end": 1071.6, "text": "project over communicate early on"} -->
+
+## Segmento 493 [17:48 - 17:54]
+for example hold frequent meetings and
+
+<!-- JSON: {"start": 1068.72, "end": 1074.88, "text": "for example hold frequent meetings and"} -->
+
+## Segmento 494 [17:51 - 17:57]
+send daily end of day progress emails
+
+<!-- JSON: {"start": 1071.6, "end": 1077.039, "text": "send daily end of day progress emails"} -->
+
+## Segmento 495 [17:54 - 18:00]
+this way they have enough time to weigh
+
+<!-- JSON: {"start": 1074.88, "end": 1080.72, "text": "this way they have enough time to weigh"} -->
+
+## Segmento 496 [17:57 - 18:03]
+the options and make decisions
+
+<!-- JSON: {"start": 1077.039, "end": 1083.12, "text": "the options and make decisions"} -->
+
+## Segmento 497 [18:00 - 18:05]
+think about the level of project details
+
+<!-- JSON: {"start": 1080.72, "end": 1085.2, "text": "think about the level of project details"} -->
+
+## Segmento 498 [18:03 - 18:07]
+each stakeholder needs
+
+<!-- JSON: {"start": 1083.12, "end": 1087.12, "text": "each stakeholder needs"} -->
+
+## Segmento 499 [18:05 - 18:08]
+you don't want to spend time diving deep
+
+<!-- JSON: {"start": 1085.2, "end": 1088.72, "text": "you don't want to spend time diving deep"} -->
+
+## Segmento 500 [18:07 - 18:10]
+with stakeholders that just need a
+
+<!-- JSON: {"start": 1087.12, "end": 1090.559, "text": "with stakeholders that just need a"} -->
+
+## Segmento 501 [18:08 - 18:13]
+project summary
+
+<!-- JSON: {"start": 1088.72, "end": 1093.1200000000001, "text": "project summary"} -->
+
+## Segmento 502 [18:10 - 18:15]
+for example the facilities team that
+
+<!-- JSON: {"start": 1090.559, "end": 1095.6789999999999, "text": "for example the facilities team that"} -->
+
+## Segmento 503 [18:13 - 18:18]
+delivers the product doesn't need daily
+
+<!-- JSON: {"start": 1093.12, "end": 1098.1599999999999, "text": "delivers the product doesn't need daily"} -->
+
+## Segmento 504 [18:15 - 18:19]
+updates on vendor pricing or website
+
+<!-- JSON: {"start": 1095.679, "end": 1099.679, "text": "updates on vendor pricing or website"} -->
+
+## Segmento 505 [18:18 - 18:21]
+issues
+
+<!-- JSON: {"start": 1098.16, "end": 1101.28, "text": "issues"} -->
+
+## Segmento 506 [18:19 - 18:23]
+on the flip side
+
+<!-- JSON: {"start": 1099.679, "end": 1103.6000000000001, "text": "on the flip side"} -->
+
+## Segmento 507 [18:21 - 18:25]
+do spend time updating key members that
+
+<!-- JSON: {"start": 1101.28, "end": 1105.84, "text": "do spend time updating key members that"} -->
+
+## Segmento 508 [18:23 - 18:28]
+need frequent updates
+
+<!-- JSON: {"start": 1103.6, "end": 1108.08, "text": "need frequent updates"} -->
+
+## Segmento 509 [18:25 - 18:30]
+the sales team will need to know pricing
+
+<!-- JSON: {"start": 1105.84, "end": 1110.72, "text": "the sales team will need to know pricing"} -->
+
+## Segmento 510 [18:28 - 18:34]
+and availability changes so a weekly
+
+<!-- JSON: {"start": 1108.08, "end": 1114.24, "text": "and availability changes so a weekly"} -->
+
+## Segmento 511 [18:30 - 18:34]
+check-in might make sense here
+
+<!-- JSON: {"start": 1110.72, "end": 1114.24, "text": "check-in might make sense here"} -->
+
+## Segmento 512 [18:36 - 18:39]
+[Music]
+
+<!-- JSON: {"start": 1116.25, "end": 1119.6, "text": "[Music]"} -->
+
+## Segmento 513 [18:37 - 18:42]
+in the last video we saw how a
+
+<!-- JSON: {"start": 1117.52, "end": 1122.24, "text": "in the last video we saw how a"} -->
+
+## Segmento 514 [18:39 - 18:44]
+stakeholder analysis shows us how to
+
+<!-- JSON: {"start": 1119.6, "end": 1124.799, "text": "stakeholder analysis shows us how to"} -->
+
+## Segmento 515 [18:42 - 18:46]
+best work with stakeholders and when to
+
+<!-- JSON: {"start": 1122.24, "end": 1126.32, "text": "best work with stakeholders and when to"} -->
+
+## Segmento 516 [18:44 - 18:48]
+communicate with all the different
+
+<!-- JSON: {"start": 1124.799, "end": 1128.6399999999999, "text": "communicate with all the different"} -->
+
+## Segmento 517 [18:46 - 18:50]
+people involved in the project
+
+<!-- JSON: {"start": 1126.32, "end": 1130.96, "text": "people involved in the project"} -->
+
+## Segmento 518 [18:48 - 18:54]
+in this video we're going to check out
+
+<!-- JSON: {"start": 1128.64, "end": 1134.96, "text": "in this video we're going to check out"} -->
+
+## Segmento 519 [18:50 - 18:57]
+another handy tool called a racy chart
+
+<!-- JSON: {"start": 1130.96, "end": 1137.44, "text": "another handy tool called a racy chart"} -->
+
+## Segmento 520 [18:54 - 18:59]
+a racy chart helps to define roles and
+
+<!-- JSON: {"start": 1134.96, "end": 1139.8400000000001, "text": "a racy chart helps to define roles and"} -->
+
+## Segmento 521 [18:57 - 19:02]
+responsibilities for individuals or
+
+<!-- JSON: {"start": 1137.44, "end": 1142.24, "text": "responsibilities for individuals or"} -->
+
+## Segmento 522 [18:59 - 19:04]
+teams to ensure work gets done
+
+<!-- JSON: {"start": 1139.84, "end": 1144.08, "text": "teams to ensure work gets done"} -->
+
+## Segmento 523 [19:02 - 19:05]
+efficiently
+
+<!-- JSON: {"start": 1142.24, "end": 1145.84, "text": "efficiently"} -->
+
+## Segmento 524 [19:04 - 19:08]
+it creates clear roles and gives
+
+<!-- JSON: {"start": 1144.08, "end": 1148.3999999999999, "text": "it creates clear roles and gives"} -->
+
+## Segmento 525 [19:05 - 19:10]
+direction for each team member there are
+
+<!-- JSON: {"start": 1145.84, "end": 1150.72, "text": "direction for each team member there are"} -->
+
+## Segmento 526 [19:08 - 19:12]
+four types of participation included in
+
+<!-- JSON: {"start": 1148.4, "end": 1152.24, "text": "four types of participation included in"} -->
+
+## Segmento 527 [19:10 - 19:15]
+a racy chart
+
+<!-- JSON: {"start": 1150.72, "end": 1155.44, "text": "a racy chart"} -->
+
+## Segmento 528 [19:12 - 19:18]
+these are responsible accountable
+
+<!-- JSON: {"start": 1152.24, "end": 1158.16, "text": "these are responsible accountable"} -->
+
+## Segmento 529 [19:15 - 19:21]
+consulted and informed
+
+<!-- JSON: {"start": 1155.44, "end": 1161.039, "text": "consulted and informed"} -->
+
+## Segmento 530 [19:18 - 19:23]
+let's take a look at each
+
+<!-- JSON: {"start": 1158.16, "end": 1163.28, "text": "let's take a look at each"} -->
+
+## Segmento 531 [19:21 - 19:26]
+responsible refers to those doing the
+
+<!-- JSON: {"start": 1161.039, "end": 1166.0, "text": "responsible refers to those doing the"} -->
+
+## Segmento 532 [19:23 - 19:28]
+work to complete the task
+
+<!-- JSON: {"start": 1163.28, "end": 1168.72, "text": "work to complete the task"} -->
+
+## Segmento 533 [19:26 - 19:30]
+accountable refers to those making sure
+
+<!-- JSON: {"start": 1166.0, "end": 1170.799, "text": "accountable refers to those making sure"} -->
+
+## Segmento 534 [19:28 - 19:34]
+the work gets done
+
+<!-- JSON: {"start": 1168.72, "end": 1174.08, "text": "the work gets done"} -->
+
+## Segmento 535 [19:30 - 19:36]
+consulted includes those giving feedback
+
+<!-- JSON: {"start": 1170.799, "end": 1176.32, "text": "consulted includes those giving feedback"} -->
+
+## Segmento 536 [19:34 - 19:37]
+like subject matter experts or decision
+
+<!-- JSON: {"start": 1174.08, "end": 1177.84, "text": "like subject matter experts or decision"} -->
+
+## Segmento 537 [19:36 - 19:40]
+makers
+
+<!-- JSON: {"start": 1176.32, "end": 1180.3999999999999, "text": "makers"} -->
+
+## Segmento 538 [19:37 - 19:42]
+and lastly we have informed
+
+<!-- JSON: {"start": 1177.84, "end": 1182.24, "text": "and lastly we have informed"} -->
+
+## Segmento 539 [19:40 - 19:44]
+which includes those just needing to
+
+<!-- JSON: {"start": 1180.4, "end": 1184.799, "text": "which includes those just needing to"} -->
+
+## Segmento 540 [19:42 - 19:46]
+know the final decisions or that a task
+
+<!-- JSON: {"start": 1182.24, "end": 1186.4, "text": "know the final decisions or that a task"} -->
+
+## Segmento 541 [19:44 - 19:48]
+is complete
+
+<!-- JSON: {"start": 1184.799, "end": 1188.48, "text": "is complete"} -->
+
+## Segmento 542 [19:46 - 19:50]
+here's an image of how this breaks down
+
+<!-- JSON: {"start": 1186.4, "end": 1190.5590000000002, "text": "here's an image of how this breaks down"} -->
+
+## Segmento 543 [19:48 - 19:53]
+in a chart form
+
+<!-- JSON: {"start": 1188.48, "end": 1193.039, "text": "in a chart form"} -->
+
+## Segmento 544 [19:50 - 19:54]
+when creating your racy chart you'll
+
+<!-- JSON: {"start": 1190.559, "end": 1194.8799999999999, "text": "when creating your racy chart you'll"} -->
+
+## Segmento 545 [19:53 - 19:56]
+need to write down each task or
+
+<!-- JSON: {"start": 1193.039, "end": 1196.799, "text": "need to write down each task or"} -->
+
+## Segmento 546 [19:54 - 19:58]
+deliverable for your project
+
+<!-- JSON: {"start": 1194.88, "end": 1198.7990000000002, "text": "deliverable for your project"} -->
+
+## Segmento 547 [19:56 - 20:01]
+and then assign it the appropriate role
+
+<!-- JSON: {"start": 1196.799, "end": 1201.36, "text": "and then assign it the appropriate role"} -->
+
+## Segmento 548 [19:58 - 20:02]
+for each stakeholder
+
+<!-- JSON: {"start": 1198.799, "end": 1202.799, "text": "for each stakeholder"} -->
+
+## Segmento 549 [20:01 - 20:04]
+to do this
+
+<!-- JSON: {"start": 1201.36, "end": 1204.799, "text": "to do this"} -->
+
+## Segmento 550 [20:02 - 20:08]
+first think about who's involved in the
+
+<!-- JSON: {"start": 1202.799, "end": 1208.799, "text": "first think about who's involved in the"} -->
+
+## Segmento 551 [20:04 - 20:11]
+project write the roles or people's name
+
+<!-- JSON: {"start": 1204.799, "end": 1211.44, "text": "project write the roles or people's name"} -->
+
+## Segmento 552 [20:08 - 20:12]
+in a row across the top of your chart
+
+<!-- JSON: {"start": 1208.799, "end": 1212.6399999999999, "text": "in a row across the top of your chart"} -->
+
+## Segmento 553 [20:11 - 20:14]
+pro tip
+
+<!-- JSON: {"start": 1211.44, "end": 1214.88, "text": "pro tip"} -->
+
+## Segmento 554 [20:12 - 20:18]
+use roles rather than names if some
+
+<!-- JSON: {"start": 1212.64, "end": 1218.72, "text": "use roles rather than names if some"} -->
+
+## Segmento 555 [20:14 - 20:19]
+people might take on more than one role
+
+<!-- JSON: {"start": 1214.88, "end": 1219.679, "text": "people might take on more than one role"} -->
+
+## Segmento 556 [20:18 - 20:22]
+next
+
+<!-- JSON: {"start": 1218.72, "end": 1222.0, "text": "next"} -->
+
+## Segmento 557 [20:19 - 20:24]
+write down the tasks or deliverables in
+
+<!-- JSON: {"start": 1219.679, "end": 1224.24, "text": "write down the tasks or deliverables in"} -->
+
+## Segmento 558 [20:22 - 20:26]
+a column on the left
+
+<!-- JSON: {"start": 1222.0, "end": 1226.559, "text": "a column on the left"} -->
+
+## Segmento 559 [20:24 - 20:29]
+try not to get too specific here you
+
+<!-- JSON: {"start": 1224.24, "end": 1229.1200000000001, "text": "try not to get too specific here you"} -->
+
+## Segmento 560 [20:26 - 20:30]
+want the chart to be simple and easy to
+
+<!-- JSON: {"start": 1226.559, "end": 1230.3999999999999, "text": "want the chart to be simple and easy to"} -->
+
+## Segmento 561 [20:29 - 20:31]
+read
+
+<!-- JSON: {"start": 1229.12, "end": 1231.6789999999999, "text": "read"} -->
+
+## Segmento 562 [20:30 - 20:34]
+after that
+
+<!-- JSON: {"start": 1230.4, "end": 1234.24, "text": "after that"} -->
+
+## Segmento 563 [20:31 - 20:37]
+go through each task and deliverable and
+
+<!-- JSON: {"start": 1231.679, "end": 1237.44, "text": "go through each task and deliverable and"} -->
+
+## Segmento 564 [20:34 - 20:40]
+ask who's responsible for doing this
+
+<!-- JSON: {"start": 1234.24, "end": 1240.88, "text": "ask who's responsible for doing this"} -->
+
+## Segmento 565 [20:37 - 20:43]
+who's accountable if it doesn't get done
+
+<!-- JSON: {"start": 1237.44, "end": 1243.52, "text": "who's accountable if it doesn't get done"} -->
+
+## Segmento 566 [20:40 - 20:45]
+who will have strong opinions to add and
+
+<!-- JSON: {"start": 1240.88, "end": 1245.6000000000001, "text": "who will have strong opinions to add and"} -->
+
+## Segmento 567 [20:43 - 20:47]
+therefore should be consulted about how
+
+<!-- JSON: {"start": 1243.52, "end": 1247.36, "text": "therefore should be consulted about how"} -->
+
+## Segmento 568 [20:45 - 20:49]
+this gets done
+
+<!-- JSON: {"start": 1245.6, "end": 1249.76, "text": "this gets done"} -->
+
+## Segmento 569 [20:47 - 20:53]
+and who needs to be informed of the
+
+<!-- JSON: {"start": 1247.36, "end": 1253.28, "text": "and who needs to be informed of the"} -->
+
+## Segmento 570 [20:49 - 20:55]
+progress or decisions made about this
+
+<!-- JSON: {"start": 1249.76, "end": 1255.52, "text": "progress or decisions made about this"} -->
+
+## Segmento 571 [20:53 - 20:56]
+assign the letters r
+
+<!-- JSON: {"start": 1253.28, "end": 1256.6399999999999, "text": "assign the letters r"} -->
+
+## Segmento 572 [20:55 - 20:57]
+a
+
+<!-- JSON: {"start": 1255.52, "end": 1257.44, "text": "a"} -->
+
+## Segmento 573 [20:56 - 20:58]
+c
+
+<!-- JSON: {"start": 1256.64, "end": 1258.48, "text": "c"} -->
+
+## Segmento 574 [20:57 - 21:01]
+and i
+
+<!-- JSON: {"start": 1257.44, "end": 1261.2, "text": "and i"} -->
+
+## Segmento 575 [20:58 - 21:03]
+based on your answers
+
+<!-- JSON: {"start": 1258.48, "end": 1263.919, "text": "based on your answers"} -->
+
+## Segmento 576 [21:01 - 21:06]
+for example as a project manager on
+
+<!-- JSON: {"start": 1261.2, "end": 1266.32, "text": "for example as a project manager on"} -->
+
+## Segmento 577 [21:03 - 21:08]
+office screen's new service launch
+
+<!-- JSON: {"start": 1263.919, "end": 1268.96, "text": "office screen's new service launch"} -->
+
+## Segmento 578 [21:06 - 21:11]
+one of your tasks is to create different
+
+<!-- JSON: {"start": 1266.32, "end": 1271.2, "text": "one of your tasks is to create different"} -->
+
+## Segmento 579 [21:08 - 21:13]
+price points for different packages and
+
+<!-- JSON: {"start": 1268.96, "end": 1273.2, "text": "price points for different packages and"} -->
+
+## Segmento 580 [21:11 - 21:15]
+delivery frequencies
+
+<!-- JSON: {"start": 1271.2, "end": 1275.8400000000001, "text": "delivery frequencies"} -->
+
+## Segmento 581 [21:13 - 21:17]
+the head of finance will be accountable
+
+<!-- JSON: {"start": 1273.2, "end": 1277.679, "text": "the head of finance will be accountable"} -->
+
+## Segmento 582 [21:15 - 21:19]
+because the project needs to stay in
+
+<!-- JSON: {"start": 1275.84, "end": 1279.84, "text": "because the project needs to stay in"} -->
+
+## Segmento 583 [21:17 - 21:22]
+budget and make money
+
+<!-- JSON: {"start": 1277.679, "end": 1282.0, "text": "budget and make money"} -->
+
+## Segmento 584 [21:19 - 21:23]
+but it's the financial analyst who's
+
+<!-- JSON: {"start": 1279.84, "end": 1283.28, "text": "but it's the financial analyst who's"} -->
+
+## Segmento 585 [21:22 - 21:25]
+responsible
+
+<!-- JSON: {"start": 1282.0, "end": 1285.36, "text": "responsible"} -->
+
+## Segmento 586 [21:23 - 21:28]
+as they're the person doing the work in
+
+<!-- JSON: {"start": 1283.28, "end": 1288.24, "text": "as they're the person doing the work in"} -->
+
+## Segmento 587 [21:25 - 21:30]
+determining optimal pricing
+
+<!-- JSON: {"start": 1285.36, "end": 1290.1589999999999, "text": "determining optimal pricing"} -->
+
+## Segmento 588 [21:28 - 21:32]
+the director of product will be
+
+<!-- JSON: {"start": 1288.24, "end": 1292.0, "text": "the director of product will be"} -->
+
+## Segmento 589 [21:30 - 21:35]
+consulted on the matter
+
+<!-- JSON: {"start": 1290.159, "end": 1295.2800000000002, "text": "consulted on the matter"} -->
+
+## Segmento 590 [21:32 - 21:38]
+as they oversee the product offerings
+
+<!-- JSON: {"start": 1292.0, "end": 1298.0, "text": "as they oversee the product offerings"} -->
+
+## Segmento 591 [21:35 - 21:39]
+and finally team members like those on
+
+<!-- JSON: {"start": 1295.28, "end": 1299.36, "text": "and finally team members like those on"} -->
+
+## Segmento 592 [21:38 - 21:43]
+the sales team
+
+<!-- JSON: {"start": 1298.0, "end": 1303.36, "text": "the sales team"} -->
+
+## Segmento 593 [21:39 - 21:45]
+need to be informed of the final pricing
+
+<!-- JSON: {"start": 1299.36, "end": 1305.52, "text": "need to be informed of the final pricing"} -->
+
+## Segmento 594 [21:43 - 21:47]
+it's possible there are several rules
+
+<!-- JSON: {"start": 1303.36, "end": 1307.6, "text": "it's possible there are several rules"} -->
+
+## Segmento 595 [21:45 - 21:50]
+that fall into the informed and
+
+<!-- JSON: {"start": 1305.52, "end": 1310.8799999999999, "text": "that fall into the informed and"} -->
+
+## Segmento 596 [21:47 - 21:50]
+consulted categories
+
+<!-- JSON: {"start": 1307.6, "end": 1310.8799999999999, "text": "consulted categories"} -->
+
+## Segmento 597 [21:51 - 21:54]
+one thing that will always remain
+
+<!-- JSON: {"start": 1311.039, "end": 1314.0, "text": "one thing that will always remain"} -->
+
+## Segmento 598 [21:52 - 21:55]
+constant
+
+<!-- JSON: {"start": 1312.64, "end": 1315.8400000000001, "text": "constant"} -->
+
+## Segmento 599 [21:54 - 21:59]
+is there will never be more than one
+
+<!-- JSON: {"start": 1314.0, "end": 1319.039, "text": "is there will never be more than one"} -->
+
+## Segmento 600 [21:55 - 22:01]
+person designated as a countable
+
+<!-- JSON: {"start": 1315.84, "end": 1321.1999999999998, "text": "person designated as a countable"} -->
+
+## Segmento 601 [21:59 - 22:03]
+this prevents confusion because having
+
+<!-- JSON: {"start": 1319.039, "end": 1323.039, "text": "this prevents confusion because having"} -->
+
+## Segmento 602 [22:01 - 22:05]
+one person accountable
+
+<!-- JSON: {"start": 1321.2, "end": 1325.8400000000001, "text": "one person accountable"} -->
+
+## Segmento 603 [22:03 - 22:07]
+clearly defines ownership
+
+<!-- JSON: {"start": 1323.039, "end": 1327.919, "text": "clearly defines ownership"} -->
+
+## Segmento 604 [22:05 - 22:09]
+however the same person that is
+
+<!-- JSON: {"start": 1325.84, "end": 1329.12, "text": "however the same person that is"} -->
+
+## Segmento 605 [22:07 - 22:11]
+accountable
+
+<!-- JSON: {"start": 1327.919, "end": 1331.2, "text": "accountable"} -->
+
+## Segmento 606 [22:09 - 22:13]
+may also be responsible
+
+<!-- JSON: {"start": 1329.12, "end": 1333.12, "text": "may also be responsible"} -->
+
+## Segmento 607 [22:11 - 22:15]
+there are several other factors that can
+
+<!-- JSON: {"start": 1331.2, "end": 1335.52, "text": "there are several other factors that can"} -->
+
+## Segmento 608 [22:13 - 22:16]
+cause role confusion
+
+<!-- JSON: {"start": 1333.12, "end": 1336.8799999999999, "text": "cause role confusion"} -->
+
+## Segmento 609 [22:15 - 22:19]
+for example
+
+<!-- JSON: {"start": 1335.52, "end": 1339.2, "text": "for example"} -->
+
+## Segmento 610 [22:16 - 22:21]
+there might be unbalanced workloads
+
+<!-- JSON: {"start": 1336.88, "end": 1341.44, "text": "there might be unbalanced workloads"} -->
+
+## Segmento 611 [22:19 - 22:22]
+which means some people might be doing
+
+<!-- JSON: {"start": 1339.2, "end": 1342.72, "text": "which means some people might be doing"} -->
+
+## Segmento 612 [22:21 - 22:26]
+more work
+
+<!-- JSON: {"start": 1341.44, "end": 1346.159, "text": "more work"} -->
+
+## Segmento 613 [22:22 - 22:28]
+or less work than others on the team
+
+<!-- JSON: {"start": 1342.72, "end": 1348.88, "text": "or less work than others on the team"} -->
+
+## Segmento 614 [22:26 - 22:31]
+or there could be an unclear hierarchy
+
+<!-- JSON: {"start": 1346.159, "end": 1351.2, "text": "or there could be an unclear hierarchy"} -->
+
+## Segmento 615 [22:28 - 22:34]
+when people aren't sure who to seek help
+
+<!-- JSON: {"start": 1348.88, "end": 1354.3200000000002, "text": "when people aren't sure who to seek help"} -->
+
+## Segmento 616 [22:31 - 22:37]
+from if a task doesn't get done
+
+<!-- JSON: {"start": 1351.2, "end": 1357.2, "text": "from if a task doesn't get done"} -->
+
+## Segmento 617 [22:34 - 22:39]
+or unclear ownership of decisions
+
+<!-- JSON: {"start": 1354.32, "end": 1359.039, "text": "or unclear ownership of decisions"} -->
+
+## Segmento 618 [22:37 - 22:41]
+where people aren't sure who makes the
+
+<!-- JSON: {"start": 1357.2, "end": 1361.919, "text": "where people aren't sure who makes the"} -->
+
+## Segmento 619 [22:39 - 22:45]
+final call on a project
+
+<!-- JSON: {"start": 1359.039, "end": 1365.44, "text": "final call on a project"} -->
+
+## Segmento 620 [22:41 - 22:48]
+another issue could be overlapping work
+
+<!-- JSON: {"start": 1361.919, "end": 1368.0800000000002, "text": "another issue could be overlapping work"} -->
+
+## Segmento 621 [22:45 - 22:50]
+this is when teams or individuals feel
+
+<!-- JSON: {"start": 1365.44, "end": 1370.3200000000002, "text": "this is when teams or individuals feel"} -->
+
+## Segmento 622 [22:48 - 22:51]
+that they're responsible for the same
+
+<!-- JSON: {"start": 1368.08, "end": 1371.52, "text": "that they're responsible for the same"} -->
+
+## Segmento 623 [22:50 - 22:53]
+work
+
+<!-- JSON: {"start": 1370.32, "end": 1373.9189999999999, "text": "work"} -->
+
+## Segmento 624 [22:51 - 22:55]
+when this happens things can get
+
+<!-- JSON: {"start": 1371.52, "end": 1375.6, "text": "when this happens things can get"} -->
+
+## Segmento 625 [22:53 - 22:57]
+confusing fast
+
+<!-- JSON: {"start": 1373.919, "end": 1377.44, "text": "confusing fast"} -->
+
+## Segmento 626 [22:55 - 22:59]
+and the same goes for excessive
+
+<!-- JSON: {"start": 1375.6, "end": 1379.52, "text": "and the same goes for excessive"} -->
+
+## Segmento 627 [22:57 - 23:01]
+communication
+
+<!-- JSON: {"start": 1377.44, "end": 1381.6000000000001, "text": "communication"} -->
+
+## Segmento 628 [22:59 - 23:02]
+while communication is usually a good
+
+<!-- JSON: {"start": 1379.52, "end": 1382.6399999999999, "text": "while communication is usually a good"} -->
+
+## Segmento 629 [23:01 - 23:04]
+thing
+
+<!-- JSON: {"start": 1381.6, "end": 1384.8799999999999, "text": "thing"} -->
+
+## Segmento 630 [23:02 - 23:06]
+too much communication can actually make
+
+<!-- JSON: {"start": 1382.64, "end": 1386.88, "text": "too much communication can actually make"} -->
+
+## Segmento 631 [23:04 - 23:09]
+things more complicated
+
+<!-- JSON: {"start": 1384.88, "end": 1389.5200000000002, "text": "things more complicated"} -->
+
+## Segmento 632 [23:06 - 23:11]
+it can cause information overload where
+
+<!-- JSON: {"start": 1386.88, "end": 1391.3600000000001, "text": "it can cause information overload where"} -->
+
+## Segmento 633 [23:09 - 23:15]
+people don't know what to pay attention
+
+<!-- JSON: {"start": 1389.52, "end": 1395.6, "text": "people don't know what to pay attention"} -->
+
+## Segmento 634 [23:11 - 23:17]
+to and so they miss something important
+
+<!-- JSON: {"start": 1391.36, "end": 1397.76, "text": "to and so they miss something important"} -->
+
+## Segmento 635 [23:15 - 23:19]
+wow there's a lot of things that might
+
+<!-- JSON: {"start": 1395.6, "end": 1399.1999999999998, "text": "wow there's a lot of things that might"} -->
+
+## Segmento 636 [23:17 - 23:21]
+cause confusion
+
+<!-- JSON: {"start": 1397.76, "end": 1401.919, "text": "cause confusion"} -->
+
+## Segmento 637 [23:19 - 23:25]
+but all these issues can be resolved or
+
+<!-- JSON: {"start": 1399.2, "end": 1405.039, "text": "but all these issues can be resolved or"} -->
+
+## Segmento 638 [23:21 - 23:28]
+even prevented with a racy analysis
+
+<!-- JSON: {"start": 1401.919, "end": 1408.159, "text": "even prevented with a racy analysis"} -->
+
+## Segmento 639 [23:25 - 23:30]
+be proactive and do this work up front
+
+<!-- JSON: {"start": 1405.039, "end": 1410.0, "text": "be proactive and do this work up front"} -->
+
+## Segmento 640 [23:28 - 23:31]
+and you'll help ensure the success of
+
+<!-- JSON: {"start": 1408.159, "end": 1411.5200000000002, "text": "and you'll help ensure the success of"} -->
+
+## Segmento 641 [23:30 - 23:33]
+your project
+
+<!-- JSON: {"start": 1410.0, "end": 1413.6, "text": "your project"} -->
+
+## Segmento 642 [23:31 - 23:35]
+congratulations on finishing this video
+
+<!-- JSON: {"start": 1411.52, "end": 1415.12, "text": "congratulations on finishing this video"} -->
+
+## Segmento 643 [23:33 - 23:37]
+in the google project management
+
+<!-- JSON: {"start": 1413.6, "end": 1417.28, "text": "in the google project management"} -->
+
+## Segmento 644 [23:35 - 23:39]
+certificate access the full learning
+
+<!-- JSON: {"start": 1415.12, "end": 1419.9189999999999, "text": "certificate access the full learning"} -->
+
+## Segmento 645 [23:37 - 23:42]
+experience including job search help and
+
+<!-- JSON: {"start": 1417.28, "end": 1422.3999999999999, "text": "experience including job search help and"} -->
+
+## Segmento 646 [23:39 - 23:44]
+start to earn your official certificate
+
+<!-- JSON: {"start": 1419.919, "end": 1424.64, "text": "start to earn your official certificate"} -->
+
+## Segmento 647 [23:42 - 23:46]
+by clicking on the icon to view the next
+
+<!-- JSON: {"start": 1422.4, "end": 1426.799, "text": "by clicking on the icon to view the next"} -->
+
+## Segmento 648 [23:44 - 23:49]
+course in this video click here and
+
+<!-- JSON: {"start": 1424.64, "end": 1429.1200000000001, "text": "course in this video click here and"} -->
+
+## Segmento 649 [23:46 - 23:53]
+subscribe to our channel to learn more
+
+<!-- JSON: {"start": 1426.799, "end": 1433.039, "text": "subscribe to our channel to learn more"} -->
+
+## Segmento 650 [23:49 - 23:53]
+from google career certificates
+
+<!-- JSON: {"start": 1429.12, "end": 1433.039, "text": "from google career certificates"} -->
+

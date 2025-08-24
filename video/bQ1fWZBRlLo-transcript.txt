@@ -1,0 +1,1032 @@
+# Transcripción con Timestamps
+
+## Segmento 1 [00:00 - 00:03]
+as the project manager you are the one
+
+<!-- JSON: {"start": 0.12, "end": 3.8000000000000003, "text": "as the project manager you are the one"} -->
+
+## Segmento 2 [00:02 - 00:06]
+who connects your team to the
+
+<!-- JSON: {"start": 2.28, "end": 6.4399999999999995, "text": "who connects your team to the"} -->
+
+## Segmento 3 [00:03 - 00:08]
+information they need throughout the
+
+<!-- JSON: {"start": 3.8, "end": 8.280000000000001, "text": "information they need throughout the"} -->
+
+## Segmento 4 [00:06 - 00:10]
+project you'll serve as the main
+
+<!-- JSON: {"start": 6.44, "end": 10.280000000000001, "text": "project you'll serve as the main"} -->
+
+## Segmento 5 [00:08 - 00:12]
+resource for your team when it comes to
+
+<!-- JSON: {"start": 8.28, "end": 12.84, "text": "resource for your team when it comes to"} -->
+
+## Segmento 6 [00:10 - 00:15]
+communicating and clarifying goals
+
+<!-- JSON: {"start": 10.28, "end": 15.838999999999999, "text": "communicating and clarifying goals"} -->
+
+## Segmento 7 [00:12 - 00:17]
+action items progress and updates it's
+
+<!-- JSON: {"start": 12.84, "end": 17.4, "text": "action items progress and updates it's"} -->
+
+## Segmento 8 [00:15 - 00:19]
+important to make sure that you're
+
+<!-- JSON: {"start": 15.839, "end": 19.080000000000002, "text": "important to make sure that you're"} -->
+
+## Segmento 9 [00:17 - 00:21]
+carrying information forward
+
+<!-- JSON: {"start": 17.4, "end": 21.72, "text": "carrying information forward"} -->
+
+## Segmento 10 [00:19 - 00:23]
+consistently and coherently so that
+
+<!-- JSON: {"start": 19.08, "end": 23.278999999999996, "text": "consistently and coherently so that"} -->
+
+## Segmento 11 [00:21 - 00:26]
+everyone understands what the current
+
+<!-- JSON: {"start": 21.72, "end": 26.198999999999998, "text": "everyone understands what the current"} -->
+
+## Segmento 12 [00:23 - 00:29]
+state of the project is and what happens
+
+<!-- JSON: {"start": 23.279, "end": 29.32, "text": "state of the project is and what happens"} -->
+
+## Segmento 13 [00:26 - 00:31]
+next teams communicate in a myriad of
+
+<!-- JSON: {"start": 26.199, "end": 31.439, "text": "next teams communicate in a myriad of"} -->
+
+## Segmento 14 [00:29 - 00:32]
+ways though project managers are
+
+<!-- JSON: {"start": 29.32, "end": 32.759, "text": "ways though project managers are"} -->
+
+## Segmento 15 [00:31 - 00:35]
+constantly communicating through
+
+<!-- JSON: {"start": 31.439, "end": 35.239, "text": "constantly communicating through"} -->
+
+## Segmento 16 [00:32 - 00:36]
+check-ins and meetings project documents
+
+<!-- JSON: {"start": 32.759, "end": 36.92, "text": "check-ins and meetings project documents"} -->
+
+## Segmento 17 [00:35 - 00:39]
+such as project plans including
+
+<!-- JSON: {"start": 35.239, "end": 39.04, "text": "such as project plans including"} -->
+
+## Segmento 18 [00:36 - 00:40]
+schedules trackers or meeting notes
+
+<!-- JSON: {"start": 36.92, "end": 40.96, "text": "schedules trackers or meeting notes"} -->
+
+## Segmento 19 [00:39 - 00:43]
+there're also hubs for team
+
+<!-- JSON: {"start": 39.04, "end": 43.28, "text": "there're also hubs for team"} -->
+
+## Segmento 20 [00:40 - 00:45]
+communication it's your responsibility
+
+<!-- JSON: {"start": 40.96, "end": 45.32, "text": "communication it's your responsibility"} -->
+
+## Segmento 21 [00:43 - 00:47]
+to be clear about how those documents
+
+<!-- JSON: {"start": 43.28, "end": 47.879000000000005, "text": "to be clear about how those documents"} -->
+
+## Segmento 22 [00:45 - 00:50]
+get used who has access to those
+
+<!-- JSON: {"start": 45.32, "end": 50.239, "text": "get used who has access to those"} -->
+
+## Segmento 23 [00:47 - 00:51]
+documents and how often the documents
+
+<!-- JSON: {"start": 47.879, "end": 51.28, "text": "documents and how often the documents"} -->
+
+## Segmento 24 [00:50 - 00:53]
+get
+
+<!-- JSON: {"start": 50.239, "end": 53.959999999999994, "text": "get"} -->
+
+## Segmento 25 [00:51 - 00:55]
+updated of course in addition to those
+
+<!-- JSON: {"start": 51.28, "end": 55.84, "text": "updated of course in addition to those"} -->
+
+## Segmento 26 [00:53 - 00:58]
+responsibilities you'll also have to
+
+<!-- JSON: {"start": 53.96, "end": 58.399, "text": "responsibilities you'll also have to"} -->
+
+## Segmento 27 [00:55 - 01:00]
+field emails instant messages and attend
+
+<!-- JSON: {"start": 55.84, "end": 60.28, "text": "field emails instant messages and attend"} -->
+
+## Segmento 28 [00:58 - 01:02]
+meetings all of these things are
+
+<!-- JSON: {"start": 58.399, "end": 62.519, "text": "meetings all of these things are"} -->
+
+## Segmento 29 [01:00 - 01:04]
+critical in driving a project forward as
+
+<!-- JSON: {"start": 60.28, "end": 64.479, "text": "critical in driving a project forward as"} -->
+
+## Segmento 30 [01:02 - 01:06]
+a project manager you are the one who
+
+<!-- JSON: {"start": 62.519, "end": 66.72, "text": "a project manager you are the one who"} -->
+
+## Segmento 31 [01:04 - 01:09]
+coordinates incoming and outgoing
+
+<!-- JSON: {"start": 64.479, "end": 69.03999999999999, "text": "coordinates incoming and outgoing"} -->
+
+## Segmento 32 [01:06 - 01:12]
+information you connect individuals to
+
+<!-- JSON: {"start": 66.72, "end": 72.119, "text": "information you connect individuals to"} -->
+
+## Segmento 33 [01:09 - 01:13]
+the necessary details and context and
+
+<!-- JSON: {"start": 69.04, "end": 73.799, "text": "the necessary details and context and"} -->
+
+## Segmento 34 [01:12 - 01:16]
+track who needs to receive what
+
+<!-- JSON: {"start": 72.119, "end": 76.32, "text": "track who needs to receive what"} -->
+
+## Segmento 35 [01:13 - 01:18]
+information and when you'll need to
+
+<!-- JSON: {"start": 73.799, "end": 78.759, "text": "information and when you'll need to"} -->
+
+## Segmento 36 [01:16 - 01:22]
+communicate certain information to your
+
+<!-- JSON: {"start": 76.32, "end": 82.36, "text": "communicate certain information to your"} -->
+
+## Segmento 37 [01:18 - 01:24]
+team multiple times and in various ways
+
+<!-- JSON: {"start": 78.759, "end": 84.4, "text": "team multiple times and in various ways"} -->
+
+## Segmento 38 [01:22 - 01:26]
+some people learn by listening some
+
+<!-- JSON: {"start": 82.36, "end": 86.24, "text": "some people learn by listening some"} -->
+
+## Segmento 39 [01:24 - 01:29]
+people learn by watching and others
+
+<!-- JSON: {"start": 84.4, "end": 89.32000000000001, "text": "people learn by watching and others"} -->
+
+## Segmento 40 [01:26 - 01:31]
+learn by doing communicating in various
+
+<!-- JSON: {"start": 86.24, "end": 91.0, "text": "learn by doing communicating in various"} -->
+
+## Segmento 41 [01:29 - 01:33]
+ways in ensures that you're sharing
+
+<!-- JSON: {"start": 89.32, "end": 93.079, "text": "ways in ensures that you're sharing"} -->
+
+## Segmento 42 [01:31 - 01:35]
+knowledge to your team in a format
+
+<!-- JSON: {"start": 91.0, "end": 95.24, "text": "knowledge to your team in a format"} -->
+
+## Segmento 43 [01:33 - 01:38]
+that's digestible and easy for them to
+
+<!-- JSON: {"start": 93.079, "end": 98.24, "text": "that's digestible and easy for them to"} -->
+
+## Segmento 44 [01:35 - 01:41]
+take in your team will have a lot of
+
+<!-- JSON: {"start": 95.24, "end": 101.28, "text": "take in your team will have a lot of"} -->
+
+## Segmento 45 [01:38 - 01:43]
+tasks to focus on be proactive and
+
+<!-- JSON: {"start": 98.24, "end": 103.52, "text": "tasks to focus on be proactive and"} -->
+
+## Segmento 46 [01:41 - 01:46]
+reinforce important information multiple
+
+<!-- JSON: {"start": 101.28, "end": 106.28, "text": "reinforce important information multiple"} -->
+
+## Segmento 47 [01:43 - 01:48]
+times in multiple ways so that no one is
+
+<!-- JSON: {"start": 103.52, "end": 108.24, "text": "times in multiple ways so that no one is"} -->
+
+## Segmento 48 [01:46 - 01:50]
+left out of the loop there are many
+
+<!-- JSON: {"start": 106.28, "end": 110.0, "text": "left out of the loop there are many"} -->
+
+## Segmento 49 [01:48 - 01:52]
+tools for communicating with your team
+
+<!-- JSON: {"start": 108.24, "end": 112.19999999999999, "text": "tools for communicating with your team"} -->
+
+## Segmento 50 [01:50 - 01:53]
+to make it easy to keep in contact and
+
+<!-- JSON: {"start": 110.0, "end": 113.719, "text": "to make it easy to keep in contact and"} -->
+
+## Segmento 51 [01:52 - 01:55]
+be on the same page throughout the
+
+<!-- JSON: {"start": 112.2, "end": 115.84, "text": "be on the same page throughout the"} -->
+
+## Segmento 52 [01:53 - 01:58]
+duration of the project some of these
+
+<!-- JSON: {"start": 113.719, "end": 118.399, "text": "duration of the project some of these"} -->
+
+## Segmento 53 [01:55 - 02:01]
+include email and messaging in-person
+
+<!-- JSON: {"start": 115.84, "end": 121.039, "text": "include email and messaging in-person"} -->
+
+## Segmento 54 [01:58 - 02:03]
+meetings video conference Ing and work
+
+<!-- JSON: {"start": 118.399, "end": 123.43900000000001, "text": "meetings video conference Ing and work"} -->
+
+## Segmento 55 [02:01 - 02:05]
+management and collaboration tools your
+
+<!-- JSON: {"start": 121.039, "end": 125.07900000000001, "text": "management and collaboration tools your"} -->
+
+## Segmento 56 [02:03 - 02:07]
+organization might have some of these
+
+<!-- JSON: {"start": 123.439, "end": 127.439, "text": "organization might have some of these"} -->
+
+## Segmento 57 [02:05 - 02:09]
+tools in place already or you might have
+
+<!-- JSON: {"start": 125.079, "end": 129.92, "text": "tools in place already or you might have"} -->
+
+## Segmento 58 [02:07 - 02:12]
+the opportunity to select some for a
+
+<!-- JSON: {"start": 127.439, "end": 132.51999999999998, "text": "the opportunity to select some for a"} -->
+
+## Segmento 59 [02:09 - 02:14]
+project in either case it's good to be
+
+<!-- JSON: {"start": 129.92, "end": 134.48, "text": "project in either case it's good to be"} -->
+
+## Segmento 60 [02:12 - 02:17]
+familiar with what's out there let's
+
+<!-- JSON: {"start": 132.52, "end": 137.12, "text": "familiar with what's out there let's"} -->
+
+## Segmento 61 [02:14 - 02:19]
+start with messaging an email email is
+
+<!-- JSON: {"start": 134.48, "end": 139.319, "text": "start with messaging an email email is"} -->
+
+## Segmento 62 [02:17 - 02:21]
+standard for business Communications so
+
+<!-- JSON: {"start": 137.12, "end": 141.20000000000002, "text": "standard for business Communications so"} -->
+
+## Segmento 63 [02:19 - 02:24]
+it's important to streamline the number
+
+<!-- JSON: {"start": 139.319, "end": 144.04, "text": "it's important to streamline the number"} -->
+
+## Segmento 64 [02:21 - 02:26]
+of emails that you send out at Google I
+
+<!-- JSON: {"start": 141.2, "end": 146.56, "text": "of emails that you send out at Google I"} -->
+
+## Segmento 65 [02:24 - 02:28]
+get tons of emails a day it's a lot of
+
+<!-- JSON: {"start": 144.04, "end": 148.28, "text": "get tons of emails a day it's a lot of"} -->
+
+## Segmento 66 [02:26 - 02:31]
+work to figure out which ones I need to
+
+<!-- JSON: {"start": 146.56, "end": 151.08, "text": "work to figure out which ones I need to"} -->
+
+## Segmento 67 [02:28 - 02:34]
+read immediately which one can wait and
+
+<!-- JSON: {"start": 148.28, "end": 154.12, "text": "read immediately which one can wait and"} -->
+
+## Segmento 68 [02:31 - 02:35]
+which ones require a reply right away
+
+<!-- JSON: {"start": 151.08, "end": 155.59900000000002, "text": "which ones require a reply right away"} -->
+
+## Segmento 69 [02:34 - 02:38]
+it's important that you understand how
+
+<!-- JSON: {"start": 154.12, "end": 158.44, "text": "it's important that you understand how"} -->
+
+## Segmento 70 [02:35 - 02:40]
+to use email in a professional context a
+
+<!-- JSON: {"start": 155.599, "end": 160.599, "text": "to use email in a professional context a"} -->
+
+## Segmento 71 [02:38 - 02:43]
+quick internet search will provide you
+
+<!-- JSON: {"start": 158.44, "end": 163.12, "text": "quick internet search will provide you"} -->
+
+## Segmento 72 [02:40 - 02:45]
+with lots of tips and examples here are
+
+<!-- JSON: {"start": 160.599, "end": 165.35999999999999, "text": "with lots of tips and examples here are"} -->
+
+## Segmento 73 [02:43 - 02:48]
+some of my key tips for you to keep in
+
+<!-- JSON: {"start": 163.12, "end": 168.08, "text": "some of my key tips for you to keep in"} -->
+
+## Segmento 74 [02:45 - 02:50]
+mind carefully select who you're sending
+
+<!-- JSON: {"start": 165.36, "end": 170.59900000000002, "text": "mind carefully select who you're sending"} -->
+
+## Segmento 75 [02:48 - 02:53]
+an email to and most importantly be
+
+<!-- JSON: {"start": 168.08, "end": 173.12, "text": "an email to and most importantly be"} -->
+
+## Segmento 76 [02:50 - 02:55]
+conscious of why you're sending it make
+
+<!-- JSON: {"start": 170.599, "end": 175.2, "text": "conscious of why you're sending it make"} -->
+
+## Segmento 77 [02:53 - 02:58]
+sure the subject field clearly states
+
+<!-- JSON: {"start": 173.12, "end": 178.04, "text": "sure the subject field clearly states"} -->
+
+## Segmento 78 [02:55 - 03:00]
+what the email is about if it's urgent
+
+<!-- JSON: {"start": 175.2, "end": 180.11999999999998, "text": "what the email is about if it's urgent"} -->
+
+## Segmento 79 [02:58 - 03:02]
+or requires a response add that back to
+
+<!-- JSON: {"start": 178.04, "end": 182.4, "text": "or requires a response add that back to"} -->
+
+## Segmento 80 [03:00 - 03:04]
+the subject and the first line of the
+
+<!-- JSON: {"start": 180.12, "end": 184.87900000000002, "text": "the subject and the first line of the"} -->
+
+## Segmento 81 [03:02 - 03:07]
+email keep your messages as short as
+
+<!-- JSON: {"start": 182.4, "end": 187.4, "text": "email keep your messages as short as"} -->
+
+## Segmento 82 [03:04 - 03:09]
+possible and stay on
+
+<!-- JSON: {"start": 184.879, "end": 189.79899999999998, "text": "possible and stay on"} -->
+
+## Segmento 83 [03:07 - 03:12]
+topic if there's a lot of information to
+
+<!-- JSON: {"start": 187.4, "end": 192.159, "text": "topic if there's a lot of information to"} -->
+
+## Segmento 84 [03:09 - 03:14]
+share consider placing the information
+
+<!-- JSON: {"start": 189.799, "end": 194.44, "text": "share consider placing the information"} -->
+
+## Segmento 85 [03:12 - 03:17]
+into a digital document you can link or
+
+<!-- JSON: {"start": 192.159, "end": 197.28, "text": "into a digital document you can link or"} -->
+
+## Segmento 86 [03:14 - 03:19]
+attach to the email then summarize what
+
+<!-- JSON: {"start": 194.44, "end": 199.56, "text": "attach to the email then summarize what"} -->
+
+## Segmento 87 [03:17 - 03:21]
+you want readers to focus on if there's
+
+<!-- JSON: {"start": 197.28, "end": 201.48, "text": "you want readers to focus on if there's"} -->
+
+## Segmento 88 [03:19 - 03:24]
+a specific action you need from the
+
+<!-- JSON: {"start": 199.56, "end": 204.519, "text": "a specific action you need from the"} -->
+
+## Segmento 89 [03:21 - 03:26]
+recipient state it clearly so that they
+
+<!-- JSON: {"start": 201.48, "end": 206.92, "text": "recipient state it clearly so that they"} -->
+
+## Segmento 90 [03:24 - 03:29]
+understand what's expected of them and
+
+<!-- JSON: {"start": 204.519, "end": 209.56, "text": "understand what's expected of them and"} -->
+
+## Segmento 91 [03:26 - 03:32]
+when your language choices matter so
+
+<!-- JSON: {"start": 206.92, "end": 212.04, "text": "when your language choices matter so"} -->
+
+## Segmento 92 [03:29 - 03:34]
+avoid void slang acronyms and shortcuts
+
+<!-- JSON: {"start": 209.56, "end": 214.0, "text": "avoid void slang acronyms and shortcuts"} -->
+
+## Segmento 93 [03:32 - 03:37]
+for words that might be more appropriate
+
+<!-- JSON: {"start": 212.04, "end": 217.4, "text": "for words that might be more appropriate"} -->
+
+## Segmento 94 [03:34 - 03:39]
+for texts oh and one more thing write in
+
+<!-- JSON: {"start": 214.0, "end": 219.4, "text": "for texts oh and one more thing write in"} -->
+
+## Segmento 95 [03:37 - 03:41]
+an appropriate tone for the person
+
+<!-- JSON: {"start": 217.4, "end": 221.72, "text": "an appropriate tone for the person"} -->
+
+## Segmento 96 [03:39 - 03:44]
+receiving the email it's generally best
+
+<!-- JSON: {"start": 219.4, "end": 224.799, "text": "receiving the email it's generally best"} -->
+
+## Segmento 97 [03:41 - 03:47]
+practice to be friendly motivating clear
+
+<!-- JSON: {"start": 221.72, "end": 227.68, "text": "practice to be friendly motivating clear"} -->
+
+## Segmento 98 [03:44 - 03:49]
+and specific as I mentioned earlier most
+
+<!-- JSON: {"start": 224.799, "end": 229.59900000000002, "text": "and specific as I mentioned earlier most"} -->
+
+## Segmento 99 [03:47 - 03:51]
+people especially other managers
+
+<!-- JSON: {"start": 227.68, "end": 231.799, "text": "people especially other managers"} -->
+
+## Segmento 100 [03:49 - 03:54]
+directors and executive get lots of
+
+<!-- JSON: {"start": 229.599, "end": 234.439, "text": "directors and executive get lots of"} -->
+
+## Segmento 101 [03:51 - 03:56]
+emails with that in mind you may want to
+
+<!-- JSON: {"start": 231.799, "end": 236.28, "text": "emails with that in mind you may want to"} -->
+
+## Segmento 102 [03:54 - 03:58]
+consider instant messaging tools like
+
+<!-- JSON: {"start": 234.439, "end": 238.68, "text": "consider instant messaging tools like"} -->
+
+## Segmento 103 [03:56 - 04:00]
+Google meet or slack this can be an
+
+<!-- JSON: {"start": 236.28, "end": 240.439, "text": "Google meet or slack this can be an"} -->
+
+## Segmento 104 [03:58 - 04:02]
+alternative to email when you just have
+
+<!-- JSON: {"start": 238.68, "end": 242.64000000000001, "text": "alternative to email when you just have"} -->
+
+## Segmento 105 [04:00 - 04:04]
+a quick question or update or as a way
+
+<!-- JSON: {"start": 240.439, "end": 244.48, "text": "a quick question or update or as a way"} -->
+
+## Segmento 106 [04:02 - 04:07]
+to alert someone to please check their
+
+<!-- JSON: {"start": 242.64, "end": 247.39999999999998, "text": "to alert someone to please check their"} -->
+
+## Segmento 107 [04:04 - 04:09]
+inbox instant messaging helps reduce
+
+<!-- JSON: {"start": 244.48, "end": 249.48, "text": "inbox instant messaging helps reduce"} -->
+
+## Segmento 108 [04:07 - 04:11]
+back and forth emails or phone calls and
+
+<!-- JSON: {"start": 247.4, "end": 251.079, "text": "back and forth emails or phone calls and"} -->
+
+## Segmento 109 [04:09 - 04:13]
+can quickly clear up
+
+<!-- JSON: {"start": 249.48, "end": 253.67999999999998, "text": "can quickly clear up"} -->
+
+## Segmento 110 [04:11 - 04:15]
+miscommunications or let you know if and
+
+<!-- JSON: {"start": 251.079, "end": 255.68, "text": "miscommunications or let you know if and"} -->
+
+## Segmento 111 [04:13 - 04:18]
+when you should take an issue to a
+
+<!-- JSON: {"start": 253.68, "end": 258.28000000000003, "text": "when you should take an issue to a"} -->
+
+## Segmento 112 [04:15 - 04:20]
+meeting be mindful of when you decide to
+
+<!-- JSON: {"start": 255.68, "end": 260.759, "text": "meeting be mindful of when you decide to"} -->
+
+## Segmento 113 [04:18 - 04:22]
+use instant messaging this kind of quick
+
+<!-- JSON: {"start": 258.28, "end": 262.52, "text": "use instant messaging this kind of quick"} -->
+
+## Segmento 114 [04:20 - 04:23]
+communication can lead to distraction
+
+<!-- JSON: {"start": 260.759, "end": 263.36, "text": "communication can lead to distraction"} -->
+
+## Segmento 115 [04:22 - 04:25]
+and
+
+<!-- JSON: {"start": 262.52, "end": 265.479, "text": "and"} -->
+
+## Segmento 116 [04:23 - 04:27]
+informality it can easily become an
+
+<!-- JSON: {"start": 263.36, "end": 267.32, "text": "informality it can easily become an"} -->
+
+## Segmento 117 [04:25 - 04:28]
+outlet to share nonwork rated
+
+<!-- JSON: {"start": 265.479, "end": 268.96, "text": "outlet to share nonwork rated"} -->
+
+## Segmento 118 [04:27 - 04:30]
+information or information that's
+
+<!-- JSON: {"start": 267.32, "end": 270.44, "text": "information or information that's"} -->
+
+## Segmento 119 [04:28 - 04:32]
+sensitive or
+
+<!-- JSON: {"start": 268.96, "end": 272.68, "text": "sensitive or"} -->
+
+## Segmento 120 [04:30 - 04:35]
+confidential it can also be difficult to
+
+<!-- JSON: {"start": 270.44, "end": 275.6, "text": "confidential it can also be difficult to"} -->
+
+## Segmento 121 [04:32 - 04:37]
+track instant messages later on if you
+
+<!-- JSON: {"start": 272.68, "end": 277.24, "text": "track instant messages later on if you"} -->
+
+## Segmento 122 [04:35 - 04:39]
+need to reference information that you
+
+<!-- JSON: {"start": 275.6, "end": 279.28000000000003, "text": "need to reference information that you"} -->
+
+## Segmento 123 [04:37 - 04:42]
+chatted about you might not be able to
+
+<!-- JSON: {"start": 277.24, "end": 282.0, "text": "chatted about you might not be able to"} -->
+
+## Segmento 124 [04:39 - 04:44]
+easily find it with instant messaging
+
+<!-- JSON: {"start": 279.28, "end": 284.0, "text": "easily find it with instant messaging"} -->
+
+## Segmento 125 [04:42 - 04:45]
+it's a good idea to ask people's
+
+<!-- JSON: {"start": 282.0, "end": 285.8, "text": "it's a good idea to ask people's"} -->
+
+## Segmento 126 [04:44 - 04:48]
+preferences on how they like to be
+
+<!-- JSON: {"start": 284.0, "end": 288.36, "text": "preferences on how they like to be"} -->
+
+## Segmento 127 [04:45 - 04:50]
+communicated with even if instant
+
+<!-- JSON: {"start": 285.8, "end": 290.24, "text": "communicated with even if instant"} -->
+
+## Segmento 128 [04:48 - 04:52]
+messaging is faster the person might
+
+<!-- JSON: {"start": 288.36, "end": 292.96000000000004, "text": "messaging is faster the person might"} -->
+
+## Segmento 129 [04:50 - 04:54]
+prefer to use email with experience
+
+<!-- JSON: {"start": 290.24, "end": 294.639, "text": "prefer to use email with experience"} -->
+
+## Segmento 130 [04:52 - 04:56]
+you'll be able to determine the most
+
+<!-- JSON: {"start": 292.96, "end": 296.35999999999996, "text": "you'll be able to determine the most"} -->
+
+## Segmento 131 [04:54 - 04:58]
+effective ways to communicate with your
+
+<!-- JSON: {"start": 294.639, "end": 298.639, "text": "effective ways to communicate with your"} -->
+
+## Segmento 132 [04:56 - 05:00]
+team next up we'll discuss some tools
+
+<!-- JSON: {"start": 296.36, "end": 300.56, "text": "team next up we'll discuss some tools"} -->
+
+## Segmento 133 [04:58 - 05:02]
+for remote meetings
+
+<!-- JSON: {"start": 298.639, "end": 302.72, "text": "for remote meetings"} -->
+
+## Segmento 134 [05:00 - 05:04]
+virtual meeting tools like Google meet
+
+<!-- JSON: {"start": 300.56, "end": 304.88, "text": "virtual meeting tools like Google meet"} -->
+
+## Segmento 135 [05:02 - 05:07]
+and zoom are great for communicating
+
+<!-- JSON: {"start": 302.72, "end": 307.16, "text": "and zoom are great for communicating"} -->
+
+## Segmento 136 [05:04 - 05:09]
+especially as remote work becomes more
+
+<!-- JSON: {"start": 304.88, "end": 309.8, "text": "especially as remote work becomes more"} -->
+
+## Segmento 137 [05:07 - 05:12]
+standard better yet each of these tools
+
+<!-- JSON: {"start": 307.16, "end": 312.12, "text": "standard better yet each of these tools"} -->
+
+## Segmento 138 [05:09 - 05:15]
+are easy to access and easy to learn how
+
+<!-- JSON: {"start": 309.8, "end": 315.56, "text": "are easy to access and easy to learn how"} -->
+
+## Segmento 139 [05:12 - 05:17]
+to use well-run online meetings can be
+
+<!-- JSON: {"start": 312.12, "end": 317.919, "text": "to use well-run online meetings can be"} -->
+
+## Segmento 140 [05:15 - 05:20]
+extremely effective they allow you and
+
+<!-- JSON: {"start": 315.56, "end": 320.08, "text": "extremely effective they allow you and"} -->
+
+## Segmento 141 [05:17 - 05:22]
+your team to interact in real time which
+
+<!-- JSON: {"start": 317.919, "end": 322.12, "text": "your team to interact in real time which"} -->
+
+## Segmento 142 [05:20 - 05:24]
+can help boost morale and create a sense
+
+<!-- JSON: {"start": 320.08, "end": 324.479, "text": "can help boost morale and create a sense"} -->
+
+## Segmento 143 [05:22 - 05:26]
+of team when it's not possible to be
+
+<!-- JSON: {"start": 322.12, "end": 326.919, "text": "of team when it's not possible to be"} -->
+
+## Segmento 144 [05:24 - 05:29]
+together in person virtual meetings can
+
+<!-- JSON: {"start": 324.479, "end": 329.08, "text": "together in person virtual meetings can"} -->
+
+## Segmento 145 [05:26 - 05:31]
+be highly engaging as attendees can
+
+<!-- JSON: {"start": 326.919, "end": 331.4, "text": "be highly engaging as attendees can"} -->
+
+## Segmento 146 [05:29 - 05:33]
+access and share files during the
+
+<!-- JSON: {"start": 329.08, "end": 333.24, "text": "access and share files during the"} -->
+
+## Segmento 147 [05:31 - 05:35]
+meeting and then there are Work
+
+<!-- JSON: {"start": 331.4, "end": 335.08, "text": "meeting and then there are Work"} -->
+
+## Segmento 148 [05:33 - 05:38]
+Management and collaboration tools like
+
+<!-- JSON: {"start": 333.24, "end": 338.479, "text": "Management and collaboration tools like"} -->
+
+## Segmento 149 [05:35 - 05:40]
+Google Drive ASA and smart sheet these
+
+<!-- JSON: {"start": 335.08, "end": 340.4, "text": "Google Drive ASA and smart sheet these"} -->
+
+## Segmento 150 [05:38 - 05:43]
+kinds of tools make it easier to share
+
+<!-- JSON: {"start": 338.479, "end": 343.71999999999997, "text": "kinds of tools make it easier to share"} -->
+
+## Segmento 151 [05:40 - 05:45]
+information among teams even better with
+
+<!-- JSON: {"start": 340.4, "end": 345.75899999999996, "text": "information among teams even better with"} -->
+
+## Segmento 152 [05:43 - 05:48]
+work management and collaboration tools
+
+<!-- JSON: {"start": 343.72, "end": 348.84000000000003, "text": "work management and collaboration tools"} -->
+
+## Segmento 153 [05:45 - 05:51]
+information sharing goes both ways team
+
+<!-- JSON: {"start": 345.759, "end": 351.08000000000004, "text": "information sharing goes both ways team"} -->
+
+## Segmento 154 [05:48 - 05:53]
+members can easily update their progress
+
+<!-- JSON: {"start": 348.84, "end": 353.11999999999995, "text": "members can easily update their progress"} -->
+
+## Segmento 155 [05:51 - 05:55]
+without the need for extra meetings or
+
+<!-- JSON: {"start": 351.08, "end": 355.59999999999997, "text": "without the need for extra meetings or"} -->
+
+## Segmento 156 [05:53 - 05:57]
+phone calls these tools can accomplish
+
+<!-- JSON: {"start": 353.12, "end": 357.639, "text": "phone calls these tools can accomplish"} -->
+
+## Segmento 157 [05:55 - 05:59]
+many different things like tracking
+
+<!-- JSON: {"start": 355.6, "end": 359.91900000000004, "text": "many different things like tracking"} -->
+
+## Segmento 158 [05:57 - 06:02]
+progress on tasks deliverables and mind
+
+<!-- JSON: {"start": 357.639, "end": 362.0, "text": "progress on tasks deliverables and mind"} -->
+
+## Segmento 159 [05:59 - 06:04]
+Milestones they can also help you to
+
+<!-- JSON: {"start": 359.919, "end": 364.12, "text": "Milestones they can also help you to"} -->
+
+## Segmento 160 [06:02 - 06:06]
+manage a budget build helpful charts and
+
+<!-- JSON: {"start": 362.0, "end": 366.639, "text": "manage a budget build helpful charts and"} -->
+
+## Segmento 161 [06:04 - 06:09]
+diagrams manage contracts and licenses
+
+<!-- JSON: {"start": 364.12, "end": 369.479, "text": "diagrams manage contracts and licenses"} -->
+
+## Segmento 162 [06:06 - 06:11]
+and keep stakeholders informed Work
+
+<!-- JSON: {"start": 366.639, "end": 371.759, "text": "and keep stakeholders informed Work"} -->
+
+## Segmento 163 [06:09 - 06:13]
+Management and collaboration tools allow
+
+<!-- JSON: {"start": 369.479, "end": 373.71999999999997, "text": "Management and collaboration tools allow"} -->
+
+## Segmento 164 [06:11 - 06:16]
+you to focus your Communications within
+
+<!-- JSON: {"start": 371.759, "end": 376.08000000000004, "text": "you to focus your Communications within"} -->
+
+## Segmento 165 [06:13 - 06:18]
+the context of specific tasks project
+
+<!-- JSON: {"start": 373.72, "end": 378.56, "text": "the context of specific tasks project"} -->
+
+## Segmento 166 [06:16 - 06:20]
+details and timelines rather than
+
+<!-- JSON: {"start": 376.08, "end": 380.15999999999997, "text": "details and timelines rather than"} -->
+
+## Segmento 167 [06:18 - 06:22]
+writing an email and linking to the
+
+<!-- JSON: {"start": 378.56, "end": 382.08, "text": "writing an email and linking to the"} -->
+
+## Segmento 168 [06:20 - 06:24]
+relevant information when you're working
+
+<!-- JSON: {"start": 380.16, "end": 384.12, "text": "relevant information when you're working"} -->
+
+## Segmento 169 [06:22 - 06:26]
+and communicating in a tool the
+
+<!-- JSON: {"start": 382.08, "end": 386.12, "text": "and communicating in a tool the"} -->
+
+## Segmento 170 [06:24 - 06:28]
+information is already there in one
+
+<!-- JSON: {"start": 384.12, "end": 388.24, "text": "information is already there in one"} -->
+
+## Segmento 171 [06:26 - 06:30]
+place for easy reference and decision
+
+<!-- JSON: {"start": 386.12, "end": 390.52, "text": "place for easy reference and decision"} -->
+
+## Segmento 172 [06:28 - 06:32]
+making another another great aspect of
+
+<!-- JSON: {"start": 388.24, "end": 392.199, "text": "making another another great aspect of"} -->
+
+## Segmento 173 [06:30 - 06:35]
+these kinds of tools is that the work
+
+<!-- JSON: {"start": 390.52, "end": 395.479, "text": "these kinds of tools is that the work"} -->
+
+## Segmento 174 [06:32 - 06:37]
+gets done in real time these tools allow
+
+<!-- JSON: {"start": 392.199, "end": 397.0, "text": "gets done in real time these tools allow"} -->
+
+## Segmento 175 [06:35 - 06:38]
+remote teams to collaborate and
+
+<!-- JSON: {"start": 395.479, "end": 398.639, "text": "remote teams to collaborate and"} -->
+
+## Segmento 176 [06:37 - 06:41]
+communicate as though they're physically
+
+<!-- JSON: {"start": 397.0, "end": 401.68, "text": "communicate as though they're physically"} -->
+
+## Segmento 177 [06:38 - 06:43]
+working in the same office together
+
+<!-- JSON: {"start": 398.639, "end": 403.599, "text": "working in the same office together"} -->
+
+## Segmento 178 [06:41 - 06:45]
+encouraging your teams to check in and
+
+<!-- JSON: {"start": 401.68, "end": 405.88, "text": "encouraging your teams to check in and"} -->
+
+## Segmento 179 [06:43 - 06:47]
+update their progress regularly helps to
+
+<!-- JSON: {"start": 403.599, "end": 407.639, "text": "update their progress regularly helps to"} -->
+
+## Segmento 180 [06:45 - 06:49]
+maintain the real-time feel of
+
+<!-- JSON: {"start": 405.88, "end": 409.71999999999997, "text": "maintain the real-time feel of"} -->
+
+## Segmento 181 [06:47 - 06:51]
+interacting with co-workers there are
+
+<!-- JSON: {"start": 407.639, "end": 411.599, "text": "interacting with co-workers there are"} -->
+
+## Segmento 182 [06:49 - 06:53]
+many different types of work management
+
+<!-- JSON: {"start": 409.72, "end": 413.72, "text": "many different types of work management"} -->
+
+## Segmento 183 [06:51 - 06:56]
+software that automatically make project
+
+<!-- JSON: {"start": 411.599, "end": 416.52, "text": "software that automatically make project"} -->
+
+## Segmento 184 [06:53 - 06:58]
+planning and tracking a lot easier and
+
+<!-- JSON: {"start": 413.72, "end": 418.56, "text": "planning and tracking a lot easier and"} -->
+
+## Segmento 185 [06:56 - 07:00]
+they are much more efficient than manual
+
+<!-- JSON: {"start": 416.52, "end": 420.039, "text": "they are much more efficient than manual"} -->
+
+## Segmento 186 [06:58 - 07:01]
+project tracking
+
+<!-- JSON: {"start": 418.56, "end": 421.759, "text": "project tracking"} -->
+
+## Segmento 187 [07:00 - 07:04]
+a quick word of caution before we move
+
+<!-- JSON: {"start": 420.039, "end": 424.71999999999997, "text": "a quick word of caution before we move"} -->
+
+## Segmento 188 [07:01 - 07:06]
+on the use access or sharing of
+
+<!-- JSON: {"start": 421.759, "end": 426.879, "text": "on the use access or sharing of"} -->
+
+## Segmento 189 [07:04 - 07:08]
+confidential or need to know information
+
+<!-- JSON: {"start": 424.72, "end": 428.96000000000004, "text": "confidential or need to know information"} -->
+
+## Segmento 190 [07:06 - 07:11]
+externally including financial and
+
+<!-- JSON: {"start": 426.879, "end": 431.72, "text": "externally including financial and"} -->
+
+## Segmento 191 [07:08 - 07:13]
+business data user data and information
+
+<!-- JSON: {"start": 428.96, "end": 433.479, "text": "business data user data and information"} -->
+
+## Segmento 192 [07:11 - 07:15]
+about our products and services is
+
+<!-- JSON: {"start": 431.72, "end": 435.8, "text": "about our products and services is"} -->
+
+## Segmento 193 [07:13 - 07:18]
+likely prohibited unless you're given
+
+<!-- JSON: {"start": 433.479, "end": 438.599, "text": "likely prohibited unless you're given"} -->
+
+## Segmento 194 [07:15 - 07:21]
+explicit permission when using shared
+
+<!-- JSON: {"start": 435.8, "end": 441.12, "text": "explicit permission when using shared"} -->
+
+## Segmento 195 [07:18 - 07:23]
+Work Management tools just be mindful of
+
+<!-- JSON: {"start": 438.599, "end": 443.599, "text": "Work Management tools just be mindful of"} -->
+
+## Segmento 196 [07:21 - 07:26]
+who wants and needs access versus who
+
+<!-- JSON: {"start": 441.12, "end": 446.12, "text": "who wants and needs access versus who"} -->
+
+## Segmento 197 [07:23 - 07:28]
+doesn't need access to do your part in
+
+<!-- JSON: {"start": 443.599, "end": 448.84, "text": "doesn't need access to do your part in"} -->
+
+## Segmento 198 [07:26 - 07:30]
+keeping important data safe there are so
+
+<!-- JSON: {"start": 446.12, "end": 450.16, "text": "keeping important data safe there are so"} -->
+
+## Segmento 199 [07:28 - 07:31]
+many different ways ways to share
+
+<!-- JSON: {"start": 448.84, "end": 451.87899999999996, "text": "many different ways ways to share"} -->
+
+## Segmento 200 [07:30 - 07:34]
+information to your team whether through
+
+<!-- JSON: {"start": 450.16, "end": 454.47900000000004, "text": "information to your team whether through"} -->
+
+## Segmento 201 [07:31 - 07:37]
+meetings emails instant messages
+
+<!-- JSON: {"start": 451.879, "end": 457.03900000000004, "text": "meetings emails instant messages"} -->
+
+## Segmento 202 [07:34 - 07:38]
+spreadsheets and trackers by becoming
+
+<!-- JSON: {"start": 454.479, "end": 458.75899999999996, "text": "spreadsheets and trackers by becoming"} -->
+
+## Segmento 203 [07:37 - 07:40]
+familiar with some of the more common
+
+<!-- JSON: {"start": 457.039, "end": 460.8, "text": "familiar with some of the more common"} -->
+
+## Segmento 204 [07:38 - 07:45]
+communication tools you can choose the
+
+<!-- JSON: {"start": 458.759, "end": 465.039, "text": "communication tools you can choose the"} -->
+
+## Segmento 205 [07:40 - 07:45]
+right one for your project needs
+
+<!-- JSON: {"start": 460.8, "end": 465.039, "text": "right one for your project needs"} -->
+
+## Segmento 206 [07:47 - 07:59]
+[Music]
+
+<!-- JSON: {"start": 467.58, "end": 479.96, "text": "[Music]"} -->
+
